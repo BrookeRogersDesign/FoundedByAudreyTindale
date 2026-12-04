@@ -152,7 +152,7 @@
 .look-card { all: unset; box-sizing: border-box; display: grid; gap: var(--s-2); width: 100%; cursor: pointer; }
 .look-card:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 4px; }
 .look-card__paper {
-  position: relative; aspect-ratio: 4 / 5; display: block; overflow: hidden;
+  position: relative; aspect-ratio: 3 / 4; display: block; overflow: hidden;
   background-color: var(--stage-paper); background-image: var(--stage-paper-texture); background-size: cover; background-blend-mode: multiply;
   transition: transform 400ms var(--ease-out), box-shadow 400ms var(--ease-out);
 }
@@ -237,3 +237,7 @@
 /* A cut-out with "edge": "none" (products.json) shows without the white sticker outline. */
 .stage .layer[data-edge="none"] img { filter: none; }
 .stage .layer[data-edge="none"].is-selected img { filter: drop-shadow(0 14px 18px rgb(0 0 0 / 0.22)); }
+
+/* More looks: the card's mini collage (a still stage) */
+.look-card__stage { position: absolute; inset: 0; display: block; }
+.look-card__stage .stage { width: 100%; height: 100%; pointer-events: none; }

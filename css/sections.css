@@ -563,3 +563,7 @@ html.no-scroll { overflow: hidden; }
   .montage__more { grid-auto-flow: column; justify-content: start; gap: var(--s-4); }
 }
 @media (prefers-reduced-motion: reduce) { .montage__look, .montage__look .gtl__dot { transition: none; } }
+
+/* Montage shown on one frame (?montage=N), for screenshots */
+.montage.is-still { height: auto; }
+.montage.is-still .montage__sticky { position: relative; }

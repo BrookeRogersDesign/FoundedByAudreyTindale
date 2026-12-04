@@ -177,6 +177,14 @@ export function mountMontage(root, { site, products, getTheLook }) {
     setActive(Math.min(frames.length - 1, Math.floor(p * frames.length)));
     root.style.setProperty('--p', p.toFixed(4));
   };
+  // ?montage=N shows frame N on its own, one screen tall and not pinned
+  // (used for full-page screenshots of the design boards).
+  const still = Number(new URLSearchParams(location.search).get('montage'));
+  if (still >= 1 && still <= frames.length) {
+    root.classList.add('is-still');
+    setActive(still - 1);
+    return;
+  }
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
   addEventListener('resize', update);
   update();

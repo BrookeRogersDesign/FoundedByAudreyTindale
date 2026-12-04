@@ -232,7 +232,21 @@ export function mountFooter(root, { site, heads }) {
 
 // Dress Up page: every look as a card on the blue paper. Live looks open in
 // the closet above; upcoming ones show their drop date.
-export function mountLooks(root, { looks }) {
+export function mountLooks(root, content) {
+  const { looks } = content;
+  // Each card shows a small, still version of the look's collage on its own
+  // backdrop (as in the Figma 'More looks' cards).
+  const get = (id) => content.products.get(id) || content.heads.get(id);
+  const mini = (look) => {
+    const wrap = h('span', { class: 'look-card__stage', 'aria-hidden': 'true' });
+    const stage = createStage(wrap, { stage: content.stage, label: look.title });
+    stage.el.removeAttribute('role');
+    stage.render({
+      layers: composeLayers({ worn: { head: look.head, ...look.items }, look, slots: content.slots, get }),
+      caption: look.caption, captionStyle: look.captionStyle, backdrop: look.backdrop,
+    }, { animate: false });
+    return wrap;
+  };
   const today = new Date().toISOString().slice(0, 10);
   const cards = [];
   const mark = (id) => cards.forEach((c) => c.el.setAttribute('aria-current', String(c.id === id)));
@@ -244,7 +258,7 @@ export function mountLooks(root, { looks }) {
       const live = !look.drop || look.drop <= today;
       const el = h(live ? 'button' : 'div', {
         class: `look-card${live ? '' : ' is-upcoming'}`, ...(live ? { type: 'button', onclick: () => { document.dispatchEvent(new CustomEvent('dc:open-look', { detail: { id: look.id } })); mark(look.id); } } : {}) },
-        h('span', { class: 'look-card__paper', 'aria-hidden': 'true' }, h('span', { class: 'look-card__caption' }, look.caption || look.title)),
+        h('span', { class: 'look-card__paper', 'aria-hidden': 'true' }, look.items ? mini(look) : h('span', { class: 'look-card__caption' }, look.caption || look.title)),
         h('span', { class: 'look-card__num' }, look.number),
         h('span', { class: 'look-card__title' }, look.title),
         h('span', { class: 'look-card__cta' }, live ? 'Try it on →' : `Drops ${formatShort(look.drop)}`));
