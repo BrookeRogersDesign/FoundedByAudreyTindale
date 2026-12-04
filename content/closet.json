@@ -132,6 +132,18 @@
           "w": 8
         }
       }
+    },
+    {
+      "id": "head-02",
+      "name": "Audrey",
+      "alt": "Audrey Tindale, black-and-white cutout, looking to camera with her hair down",
+      "src": "assets/cutouts/audrey-head-02.png"
+    },
+    {
+      "id": "head-03",
+      "name": "Audrey",
+      "alt": "Audrey Tindale, black-and-white cutout, blowing a kiss",
+      "src": "assets/cutouts/audrey-head-03.png"
     }
   ]
 }

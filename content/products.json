@@ -3789,7 +3789,7 @@
    "commentary": "",
    "image": "assets/cutouts/look02-shashi-cowgirl-earrings.png",
    "cutout": {
-    "src": "assets/cutouts/look02-shashi-cowgirl-earrings.png",
+    "src": "assets/cutouts/look02-shashi-cowgirl-earrings-head02.png",
     "placement": {
      "x": 31.4,
      "y": 17.6,
@@ -3925,7 +3925,7 @@
    "commentary": "",
    "image": "assets/cutouts/look03-macrae-maggie-crystal-drop-earrings.png",
    "cutout": {
-    "src": "assets/cutouts/look03-macrae-maggie-crystal-drop-earrings.png",
+    "src": "assets/cutouts/look03-macrae-maggie-crystal-drop-earrings-head03.png",
     "placement": {
      "x": 48.3,
      "y": 16.2,

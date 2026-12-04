@@ -42,7 +42,7 @@
    "caption": "Sherpa and\nmicro shorts",
    "captionStyle": "corner",
    "_placeholder": "Title and caption are placeholders until Audrey names this look.",
-   "head": "head-01",
+   "head": "head-02",
    "items": {
     "outerwear": "look02-gap-sherpa-flight-jacket",
     "bag": "look02-reformation-valentina-mini-beaded-bag",
@@ -53,15 +53,15 @@
    },
    "placements": {
     "head": {
-     "x": 33.4,
-     "y": 7.6,
-     "w": 28.0,
+     "x": 29.2,
+     "y": 9.2,
+     "w": 31.5,
      "r": 0
     },
     "earrings": {
-     "x": 31.4,
-     "y": 17.6,
-     "w": 23.5,
+     "x": 32.0,
+     "y": 21.3,
+     "w": 23.0,
      "r": 0
     },
     "bag": {
@@ -106,7 +106,7 @@
    "caption": "Feathers and\nleather",
    "captionStyle": "corner",
    "_placeholder": "Title and caption are placeholders until Audrey names this look.",
-   "head": "head-01",
+   "head": "head-03",
    "items": {
     "earrings": "look03-macrae-maggie-crystal-drop-earrings",
     "bag": "look03-farm-rio-beaded-macrame-bucket-bag",
@@ -117,14 +117,14 @@
    "placements": {
     "head": {
      "x": 49.7,
-     "y": 4.4,
-     "w": 26.3,
+     "y": 6.5,
+     "w": 28.4,
      "r": 0
     },
     "earrings": {
-     "x": 48.3,
-     "y": 16.2,
-     "w": 19.9,
+     "x": 48.7,
+     "y": 17.1,
+     "w": 21.8,
      "r": 0
     },
     "top": {

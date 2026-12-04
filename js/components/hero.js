@@ -13,7 +13,8 @@ export function mountHero(root, content) {
   const toggle = h('button', { class: 'hero__toggle', type: 'button', 'aria-pressed': 'false', hidden: true }, 'Pause');
   const collage = hero.collage;
 
-  root.append(
+  // append() writes a null as the text "null", so drop empty slots first.
+  root.append(...[
     media,
     h('h1', { class: 'hero__wordmark', 'aria-label': hero.headline.replace(/\n/g, ' ') }, wordmark(hero.headline)),
     collage?.outfits
@@ -23,7 +24,7 @@ export function mountHero(root, content) {
       h('ul', { class: 'hero__notes' }, (hero.notes || []).map((n) => h('li', {}, n))),
       hero.statement ? h('p', { class: 'hero__statement' }, hero.statement) : null),
     toggle,
-  );
+  ].filter(Boolean));
 
   // Letter-by-letter reveal, like a title card being set.
   requestAnimationFrame(() => root.classList.add('is-in'));

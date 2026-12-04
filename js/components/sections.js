@@ -24,11 +24,11 @@ export function mountNav(root, { site }) {
       contact ? h('a', { class: 'nav__contact', href: contact.href, 'aria-current': location.pathname.endsWith(contact.href) ? 'page' : null }, contact.label) : null));
 
   // Small screens: a "Menu" button opens a full-screen sheet of links.
-  const items = [{ label: 'Home', href: './' }, ...site.nav];
+  const items = site.nav;
   const sheet = h('div', { class: 'menu-sheet', id: 'menu-sheet', hidden: true },
     h('ul', { class: 'menu-sheet__links' }, items.map((item, i) => h('li', {},
-      h('a', { href: item.href, onclick: () => setOpen(false), 'aria-current': item.href !== './' && location.pathname.endsWith(item.href) ? 'page' : null },
-        h('span', { class: 'menu-sheet__num' }, String(i).padStart(2, '0')), item.label)))),
+      h('a', { href: item.href, onclick: () => setOpen(false), 'aria-current': location.pathname.endsWith(item.href) ? 'page' : null },
+        h('span', { class: 'menu-sheet__num' }, String(i + 1).padStart(2, '0')), item.label)))),
     h('a', { class: 'btn menu-sheet__cta', href: cta.href, onclick: () => setOpen(false) }, cta.label),
     );
   const toggle = h('button', { type: 'button', class: 'nav__menu', 'aria-expanded': 'false', 'aria-controls': 'menu-sheet', onclick: () => setOpen(sheet.hidden) }, 'Menu');
