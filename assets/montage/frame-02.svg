@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#c4c4c4"/><stop offset="1" stop-color="#3d3d3d"/></linearGradient></defs>
+<rect width="1200" height="1500" fill="url(#g)"/>
+<text x="600" y="760" font-family="Courier New, monospace" font-size="40" text-anchor="middle" fill="#fff" opacity=".7">MONTAGE PHOTO 02 · 4:5</text>
+</svg>

@@ -1,0 +1,160 @@
+{
+ "_doc": "Styled outfits ('looks'), shown in order. 'items' maps slot -> product id. 'placements' optionally art-directs one look (overrides slot + product defaults). 'caption' is the handwritten/typewriter note on the collage. 'sponsor' is reserved for future sponsored collections. 'drop' is the date the look goes live (used by the Outfit Drops archive). 'backdrop' swaps the stage background for one look (an image path).",
+ "looks": [
+  {
+   "id": "look-01-red-boots",
+   "number": "01",
+   "title": "Cape and Cowboy Boots",
+   "caption": "Cape and\ncowboy boots",
+   "captionStyle": "corner",
+   "_placeholder": "Title and caption are PLACEHOLDERS (Audrey to name this look). Drop date set to the day it was added.",
+   "head": "head-01",
+   "items": {
+    "dress": "look01-dissh-daphne-cape-top",
+    "belt": "look01-asos-horse-belt",
+    "shoes": "look01-idyllwind-redhot-boots",
+    "bag": "look01-fur-clutch",
+    "earrings": "look01-jennifer-behr-carmella-ruby"
+   },
+   "placements": {
+    "head": {
+     "x": 51.7,
+     "y": 4.5,
+     "w": 31.1
+    },
+    "shoes": {
+     "z": 100
+    },
+    "earrings": {
+     "x": 48.6,
+     "y": 18.2,
+     "w": 24.9
+    }
+   },
+   "sponsor": null,
+   "drop": "2026-12-04",
+   "backdrop": "assets/textures/green-linen.jpg"
+  },
+  {
+   "id": "look-02-sherpa-shorts",
+   "number": "02",
+   "title": "Sherpa and Micro Shorts",
+   "caption": "Sherpa and\nmicro shorts",
+   "captionStyle": "corner",
+   "_placeholder": "Title and caption are placeholders until Audrey names this look.",
+   "head": "head-01",
+   "items": {
+    "outerwear": "look02-gap-sherpa-flight-jacket",
+    "bag": "look02-reformation-valentina-mini-beaded-bag",
+    "shoes": "look02-inc-skylar-fold-over-boots",
+    "earrings": "look02-shashi-cowgirl-earrings",
+    "bottom": "bottom-ten-ensue-satin-short",
+    "top": "look02-reformation-haley-kate-top"
+   },
+   "placements": {
+    "head": {
+     "x": 33.4,
+     "y": 7.6,
+     "w": 28.0,
+     "r": 0
+    },
+    "earrings": {
+     "x": 31.4,
+     "y": 17.6,
+     "w": 23.5,
+     "r": 0
+    },
+    "bag": {
+     "x": 20.6,
+     "y": 36.0,
+     "w": 28.0,
+     "r": 0
+    },
+    "outerwear": {
+     "x": 67.4,
+     "y": 17.4,
+     "w": 51.0,
+     "r": 0
+    },
+    "top": {
+     "x": 33.5,
+     "y": 29.0,
+     "w": 30.5,
+     "r": 0
+    },
+    "bottom": {
+     "x": 33.5,
+     "y": 52.2,
+     "w": 38.2,
+     "r": 0
+    },
+    "shoes": {
+     "x": 35.1,
+     "y": 69.9,
+     "w": 20.1,
+     "r": 0
+    }
+   },
+   "sponsor": null,
+   "drop": null,
+   "backdrop": "assets/textures/magenta-paper.jpg"
+  },
+  {
+   "id": "look-03-feathers-leather",
+   "number": "03",
+   "title": "Feathers and Leather",
+   "caption": "Feathers and\nleather",
+   "captionStyle": "corner",
+   "_placeholder": "Title and caption are placeholders until Audrey names this look.",
+   "head": "head-01",
+   "items": {
+    "earrings": "look03-macrae-maggie-crystal-drop-earrings",
+    "bag": "look03-farm-rio-beaded-macrame-bucket-bag",
+    "shoes": "look03-reformation-wyler-heeled-mule",
+    "top": "look03-la-doublej-la-scala-top",
+    "bottom": "look03-baum-und-pferdgarten-napolen-pants"
+   },
+   "placements": {
+    "head": {
+     "x": 49.7,
+     "y": 4.4,
+     "w": 26.3,
+     "r": 0
+    },
+    "earrings": {
+     "x": 48.3,
+     "y": 16.2,
+     "w": 19.9,
+     "r": 0
+    },
+    "top": {
+     "x": 49.7,
+     "y": 22.5,
+     "w": 33.7,
+     "r": 0
+    },
+    "bottom": {
+     "x": 50.0,
+     "y": 50.5,
+     "w": 25.7,
+     "r": 0
+    },
+    "bag": {
+     "x": 37.8,
+     "y": 22.0,
+     "w": 13.0,
+     "r": 0
+    },
+    "shoes": {
+     "x": 60.5,
+     "y": 69.2,
+     "w": 21.1,
+     "r": 0
+    }
+   },
+   "sponsor": null,
+   "drop": null,
+   "backdrop": "assets/textures/blue-linen.jpg"
+  }
+ ]
+}

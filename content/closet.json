@@ -1,0 +1,137 @@
+{
+  "_doc": "Stage + slot configuration for the Digital Closet. Positions are percentages of the stage (x = horizontal centre of the cutout, y = top edge, w = width). Height follows each cutout's own aspect ratio. Precedence: look.placements > head.placements > product.cutout.placement > slot.placement. 'z' is stacking order; 'railOrder' is the order of the wardrobe tabs. A placement can also set 'z' to restack one piece (look 01 puts the boots over the long hem).",
+  "stage": {
+    "aspectRatio": "3 / 4",
+    "cutoutEdge": "sticker",
+    "background": null
+  },
+  "railOrder": [
+    "head",
+    "top",
+    "bottom",
+    "dress",
+    "outerwear",
+    "belt",
+    "shoes",
+    "bag",
+    "earrings"
+  ],
+  "slots": [
+    {
+      "id": "shoes",
+      "label": "Shoes",
+      "z": 10,
+      "optional": true,
+      "placement": {
+        "x": 47,
+        "y": 84,
+        "w": 40
+      }
+    },
+    {
+      "id": "bottom",
+      "label": "Bottoms",
+      "z": 20,
+      "optional": true,
+      "placement": {
+        "x": 48,
+        "y": 56,
+        "w": 20
+      }
+    },
+    {
+      "id": "dress",
+      "label": "Dresses",
+      "z": 25,
+      "optional": true,
+      "placement": {
+        "x": 47,
+        "y": 38,
+        "w": 30
+      }
+    },
+    {
+      "id": "top",
+      "label": "Tops",
+      "z": 30,
+      "optional": true,
+      "placement": {
+        "x": 47,
+        "y": 37,
+        "w": 38
+      }
+    },
+    {
+      "id": "outerwear",
+      "label": "Outerwear",
+      "z": 40,
+      "optional": true,
+      "placement": {
+        "x": 47,
+        "y": 35,
+        "w": 44
+      }
+    },
+    {
+      "id": "bag",
+      "label": "Bags",
+      "z": 50,
+      "optional": true,
+      "placement": {
+        "x": 28,
+        "y": 62,
+        "w": 22,
+        "r": -4
+      }
+    },
+    {
+      "id": "head",
+      "label": "Audrey",
+      "z": 60,
+      "optional": false,
+      "placement": {
+        "x": 54,
+        "y": 0,
+        "w": 52
+      },
+      "shoppable": false
+    },
+    {
+      "id": "earrings",
+      "label": "Earrings",
+      "z": 70,
+      "optional": true,
+      "placement": {
+        "x": 54,
+        "y": 23,
+        "w": 30
+      }
+    },
+    {
+      "id": "belt",
+      "label": "Belts",
+      "z": 35,
+      "optional": true,
+      "placement": {
+        "x": 52.2,
+        "y": 39.5,
+        "w": 18.2
+      }
+    }
+  ],
+  "heads": [
+    {
+      "id": "head-01",
+      "name": "Audrey",
+      "alt": "Audrey Tindale, black-and-white cutout, head tilted with a smile",
+      "src": "assets/cutouts/audrey-head-01.png",
+      "placements": {
+        "earrings": {
+          "x": 66.5,
+          "y": 29,
+          "w": 8
+        }
+      }
+    }
+  ]
+}

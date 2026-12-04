@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+<rect width="400" height="500" fill="#f2f2f0"/>
+<circle cx="200" cy="230" r="70" fill="none" stroke="#b9b9b5" stroke-width="10"/>
+<text x="200" y="400" font-family="Courier New, monospace" font-size="18" text-anchor="middle" fill="#111" opacity=".5">product photo</text>
+</svg>

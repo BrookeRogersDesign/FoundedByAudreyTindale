@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Founded By Audrey Tindale | The Digital Closet</title>
+  <meta name="description" content="A curated, interactive closet by Audrey Tindale. Try on looks, swap pieces, and discover what Audrey is finding.">
+  <!-- Link preview (iMessage, Instagram DMs, Slack, Facebook, X). Once the site has its domain,
+       make og:image a full address, e.g. https://<domain>/assets/share/share-thumbnail.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Founded By Audrey Tindale">
+  <meta property="og:title" content="Founded By Audrey Tindale | The Digital Closet">
+  <meta property="og:description" content="A curated, interactive closet by Audrey Tindale. Try on looks, swap pieces, and discover what Audrey is finding.">
+  <meta property="og:image" content="assets/share/share-thumbnail.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Three of Audrey's outfits as paper-doll collages on magenta paper">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/share/share-thumbnail.jpg">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/closet.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#closet">Skip to the closet</a>
+
+  <nav class="nav" data-mount="nav" aria-label="Main"></nav>
+
+  <main>
+    <!-- 01 Hero: Audrey's three outfits on magenta paper -->
+    <section class="hero" id="top" data-mount="hero" aria-label="Introduction"></section>
+
+    <!-- 02 About -->
+    <section class="about" id="about" data-mount="about"></section>
+
+    <!-- 04 Interactive Digital Closet -->
+    <section class="section section--closet" id="closet" aria-labelledby="closet-title">
+      <header class="section-head">
+        <p class="eyebrow">The Digital Closet</p>
+        <h2 class="display" id="closet-title">Dress Me</h2>
+        <p class="lede">Pick a look, then swap any piece. Every item is shoppable.</p>
+        <a class="shop-link" href="dress-up.html">Open the full Dress Up page →</a>
+      </header>
+      <div data-mount="closet"></div>
+    </section>
+
+    <!-- 04b Full-bleed video -->
+    <section class="film" id="film" data-mount="film" aria-label="Video"></section>
+
+    <!-- 05 The Weekly Edit -->
+    <section class="section" id="edit" data-mount="edit" aria-label="Curated by Audrey"></section>
+
+    <!-- 06 Scroll-through photo montage (frame 03 is the August 14th Get the Look) -->
+    <section class="montage" id="montage" data-mount="montage" aria-label="Photo montage"></section>
+
+    <!-- 07 Outfit drops -->
+    <section class="section section--community" id="community" data-mount="community" aria-label="Outfit drops"></section>
+  </main>
+
+  <footer class="footer" data-mount="footer"></footer>
+</body>
+</html>

@@ -1,0 +1,4056 @@
+{
+ "_doc": "The product catalog. One entry per real-world item. 'slot' puts it in the Digital Closet (needs a 'cutout'); items with slot null only appear in edits. 'affiliate' is optional: when present its url replaces 'url' and the link is marked rel=sponsored. 'occupies' lists other slots this item replaces (a dress occupies top + bottom). All brands, prices and links are PLACEHOLDERS. Items with source 'shopmy:...' were imported from Audrey's ShopMy collections: 'affiliate.url' is the link ShopMy served (replace with her permanent ShopMy product links from the dashboard when available); 'url' is the clean brand page used as fallback. Prices are not shown on ShopMy collection pages, so they are null until filled in.",
+ "currency": "USD",
+ "products": [
+  {
+   "id": "look01-dissh-daphne-cape-top",
+   "slot": "dress",
+   "occupies": [
+    "top",
+    "bottom"
+   ],
+   "category": "Tops",
+   "name": "Daphne Black Knit Cape Top",
+   "brand": "DISSH",
+   "price": 170,
+   "url": "https://dissh.com/products/daphne-black-knit-cape-top",
+   "affiliate": null,
+   "commentary": "",
+   "details": "Long sleeve knit cape top, wide boat neckline, draped cape at the back.",
+   "image": "assets/cutouts/look01-dissh-daphne-cape-top.png",
+   "cutout": {
+    "src": "assets/cutouts/look01-dissh-daphne-cape-top.png",
+    "placement": {
+     "x": 52.2,
+     "y": 23.2,
+     "w": 39.5
+    }
+   },
+   "tags": [
+    "black",
+    "knit",
+    "look-01"
+   ]
+  },
+  {
+   "id": "look01-asos-horse-belt",
+   "slot": "belt",
+   "category": "Accessories",
+   "name": "Faux Suede Waist and Hip Belt with Horse Buckle in Chocolate",
+   "brand": "ASOS DESIGN",
+   "price": null,
+   "url": "https://www.asos.com/us/asos-design/asos-design-faux-suede-waist-and-hip-belt-with-horse-buckle-in-chocolate/prd/211829200",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look01-asos-horse-belt.png",
+   "cutout": {
+    "src": "assets/cutouts/look01-asos-horse-belt.png",
+    "placement": {
+     "x": 52.2,
+     "y": 39.5,
+     "w": 18.2
+    }
+   },
+   "tags": [
+    "brown",
+    "western",
+    "look-01"
+   ]
+  },
+  {
+   "id": "look01-idyllwind-redhot-boots",
+   "slot": "shoes",
+   "category": "Shoes",
+   "name": "Redhot Western Boots, Snip Toe",
+   "brand": "Idyllwind",
+   "price": 229.5,
+   "url": "https://idyllwind.com/products/redhot-western-boots-snip-toe",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look01-idyllwind-redhot-boots.png",
+   "cutout": {
+    "src": "assets/cutouts/look01-idyllwind-redhot-boots.png",
+    "placement": {
+     "x": 53.0,
+     "y": 74.0,
+     "w": 30.1
+    }
+   },
+   "tags": [
+    "red",
+    "western",
+    "boots",
+    "look-01"
+   ]
+  },
+  {
+   "id": "look01-jennifer-behr-carmella-ruby",
+   "slot": "earrings",
+   "category": "Jewelry",
+   "name": "Carmella Earrings, Ruby",
+   "brand": "Jennifer Behr",
+   "price": 298,
+   "url": "https://www.jenniferbehr.com/products/carmella-earrings-ruby",
+   "affiliate": null,
+   "commentary": "",
+   "details": "Silk tassels on knotted button studs.",
+   "image": "assets/cutouts/look01-jennifer-behr-carmella-ruby.png",
+   "cutout": {
+    "src": "assets/cutouts/look01-jennifer-behr-carmella-ruby.png",
+    "placement": {
+     "x": 48.6,
+     "y": 18.2,
+     "w": 24.9
+    },
+    "edge": "none"
+   },
+   "tags": [
+    "red",
+    "tassel",
+    "look-01"
+   ]
+  },
+  {
+   "id": "look01-fur-clutch",
+   "slot": "bag",
+   "category": "Bags",
+   "name": "Fur-Trim Clutch",
+   "brand": "Brand TBC",
+   "price": null,
+   "url": null,
+   "affiliate": null,
+   "commentary": "",
+   "_note": "PLACEHOLDER: no link yet. Add brand, name, price and url when Brooke sends it.",
+   "image": "assets/cutouts/look01-fur-clutch.png",
+   "cutout": {
+    "src": "assets/cutouts/look01-fur-clutch.png",
+    "placement": {
+     "x": 33.4,
+     "y": 41.2,
+     "w": 31.4
+    }
+   },
+   "tags": [
+    "fur",
+    "clutch",
+    "look-01"
+   ]
+  },
+  {
+   "id": "bottom-ten-ensue-satin-short",
+   "slot": "bottom",
+   "category": "Bottoms",
+   "name": "Ensue Satin Short",
+   "brand": "Ten",
+   "retailer": "Aritzia",
+   "price": 88,
+   "url": "https://www.aritzia.com/us/en/product/ensue-satin-short/137616006.html?color=37627",
+   "affiliate": null,
+   "commentary": "",
+   "details": "Super low-rise micro short in stretch satin, slim fit.",
+   "image": "assets/cutouts/bottom-ten-ensue-satin-short.png",
+   "cutout": {
+    "src": "assets/cutouts/bottom-ten-ensue-satin-short.png",
+    "placement": {
+     "x": 47,
+     "y": 57,
+     "w": 24
+    }
+   },
+   "tags": [
+    "brown",
+    "satin",
+    "micro-short",
+    "look-02"
+   ]
+  },
+  {
+   "id": "shoes-gianni-bini-etta-slingback",
+   "slot": "shoes",
+   "category": "Shoes",
+   "name": "Etta Velvet Band Jacket Slingback Pumps",
+   "brand": "Gianni Bini x Hadley Greene",
+   "retailer": "Dillard's",
+   "price": null,
+   "url": "https://www.dillards.com/p/gianni-bini-x-hadley-greene-etta-velvet-band-jacket-slingback-pumps/522368765",
+   "affiliate": null,
+   "commentary": "",
+   "_note": "Price not filled in: Dillard's blocked the automated lookup. Add it by hand.",
+   "image": "assets/cutouts/shoes-gianni-bini-etta-slingback.png",
+   "cutout": {
+    "src": "assets/cutouts/shoes-gianni-bini-etta-slingback.png",
+    "placement": {
+     "x": 50,
+     "y": 82,
+     "w": 32
+    }
+   },
+   "tags": [
+    "black",
+    "velvet",
+    "slingback",
+    "pumps"
+   ]
+  },
+  {
+   "id": "edit-ribbed-tights",
+   "slot": null,
+   "category": "Accessories",
+   "name": "Ribbed Opaque Tights",
+   "brand": "Placeholder Brand P",
+   "price": 32,
+   "url": "https://example.com/products/tights",
+   "affiliate": null,
+   "commentary": "The winter essential nobody talks about.",
+   "image": "assets/products/edit-ribbed-tights.svg",
+   "cutout": null,
+   "tags": []
+  },
+  {
+   "id": "edit-silver-hoops",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Chunky Silver Hoops",
+   "brand": "Emerging Label Q",
+   "price": 120,
+   "url": "https://example.com/products/hoops",
+   "affiliate": null,
+   "commentary": "Small studio, recycled silver.",
+   "image": "assets/products/edit-silver-hoops.svg",
+   "cutout": null,
+   "tags": [],
+   "emerging": true
+  },
+  {
+   "id": "edit-leather-gloves",
+   "slot": null,
+   "category": "Accessories",
+   "name": "Opera-Length Leather Gloves",
+   "brand": "Placeholder Brand R",
+   "price": 160,
+   "url": "https://example.com/products/gloves",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/products/edit-leather-gloves.svg",
+   "cutout": null,
+   "tags": []
+  },
+  {
+   "id": "edit-cherry-scarf",
+   "slot": null,
+   "category": "Accessories",
+   "name": "Cherry Wool Scarf",
+   "brand": "Placeholder Brand S",
+   "price": 85,
+   "url": "https://example.com/products/scarf",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/products/edit-cherry-scarf.svg",
+   "cutout": null,
+   "tags": []
+  },
+  {
+   "id": "edit-pearl-clip",
+   "slot": null,
+   "category": "Hair",
+   "name": "Pearl Claw Clip",
+   "brand": "Emerging Label T",
+   "price": 48,
+   "url": "https://example.com/products/claw-clip",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/products/edit-pearl-clip.svg",
+   "cutout": null,
+   "tags": [],
+   "emerging": true
+  },
+  {
+   "id": "edit-wool-beret",
+   "slot": null,
+   "category": "Hats",
+   "name": "Navy Wool Beret",
+   "brand": "Placeholder Brand U",
+   "price": 70,
+   "url": "https://example.com/products/beret",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/products/edit-wool-beret.svg",
+   "cutout": null,
+   "tags": []
+  },
+  {
+   "id": "shopmy-14k-gold-tiny-diamond-cross-necklace",
+   "slot": null,
+   "category": "Necklaces",
+   "name": "14K Gold Tiny Diamond Cross Necklace",
+   "details": null,
+   "brand": "Ferkos Fine Jewelry",
+   "price": null,
+   "url": "https://ferkosfinejewelry.com/collections/all/products/tiny-diamond-cross-necklace-14k-gold",
+   "affiliate": {
+    "url": "https://apiv3.shopmy.us/api/redirect_click?clickId=02a94eec-c199-46c8-b9f7-eb8a56c78902&cid=user-279917-pin-61217441-puser-null-src-web-clk-mFDkcVwu3uE3lW&url=https%3A%2F%2Fferkosfinejewelry.com%2Fcollections%2Fall%2Fproducts%2Ftiny-diamond-cross-necklace-14k-gold%3Futm_source%3DShopMy%26utm_medium%3Daffiliate%26utm_campaign%3DAudrey%20Tindale%20%26utm_content%3DEveryday%20Jewelry%26utm_referrer%3Dshopmy.us",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61217251-1780010720292-N11037YW_1x1%20copy.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-petite-helena-wrap-band-ring",
+   "slot": null,
+   "category": "Rings",
+   "name": "Petite Helena Wrap Band Ring",
+   "details": "Sterling Silver with 18K Yellow Gold and Diamonds, 4mm",
+   "brand": "David Yurman",
+   "price": null,
+   "url": "https://www.davidyurman.com/womens/rings/petite-helena-wrap-band-ring-in-sterling-silver-with-18k-yellow-gold-and-diamonds-4mm-R16393DS8.html",
+   "affiliate": {
+    "url": "https://www.davidyurman.com/womens/rings/petite-helena-wrap-band-ring-in-sterling-silver-with-18k-yellow-gold-and-diamonds-4mm-R16393DS8.html?dwvar_R16393DS8_color=DI&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61217088-1780010671520-R16393DS8ADI.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-petite-buckle-ring",
+   "slot": null,
+   "category": "Rings",
+   "name": "Petite Buckle Ring",
+   "details": "Sterling Silver with 18K Yellow Gold, 2mm",
+   "brand": "David Yurman",
+   "price": null,
+   "url": "https://www.davidyurman.com/womens/rings/petite-buckle-ring-in-sterling-silver-with-18k-yellow-gold-2mm-R16517+S8.html",
+   "affiliate": {
+    "url": "https://www.davidyurman.com/womens/rings/petite-buckle-ring-in-sterling-silver-with-18k-yellow-gold-2mm-R16517+S8.html?dwvar_R16517%20S8_color=ZZ&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61217008-1780010646738-R16517-S8.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-renaissance-ring",
+   "slot": null,
+   "category": "Rings",
+   "name": "Renaissance® Ring",
+   "details": "Sterling Silver with 14K Yellow Gold, Pearls and Diamonds, 2.3mm",
+   "brand": "David Yurman",
+   "price": null,
+   "url": "https://www.davidyurman.com/womens/rings/renaissance-ring-in-sterling-silver-with-14k-yellow-gold-and-diamonds-2.3mm-R14434DS4.html",
+   "affiliate": {
+    "url": "https://www.davidyurman.com/womens/rings/renaissance-ring-in-sterling-silver-with-14k-yellow-gold-and-diamonds-2.3mm-R14434DS4.html?dwvar_R14434DS4_color=KW&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216960-1780010632872-R14434DS4DKWDI.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-petite-x-center-station-bracelet",
+   "slot": null,
+   "category": "Bracelets",
+   "name": "Petite X Center Station Bracelet",
+   "details": "Sterling Silver with 18K Yellow Gold, 5.2mm",
+   "brand": "David Yurman",
+   "price": null,
+   "url": "https://www.davidyurman.com/womens/bracelets/petite-x-center-station-bracelet-in-sterling-silver-with-18k-yellow-gold-5.2mm-B16890+S8.html",
+   "affiliate": {
+    "url": "https://www.davidyurman.com/womens/bracelets/petite-x-center-station-bracelet-in-sterling-silver-with-18k-yellow-gold-5.2mm-B16890+S8.html?dwvar_B16890%20S8_color=ZZ&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216897-1780010605833-B16890-S8.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-classic-cable-station-bracelet",
+   "slot": null,
+   "category": "Bracelets",
+   "name": "Classic Cable Station Bracelet",
+   "details": "Sterling Silver with Diamonds, 4mm",
+   "brand": "David Yurman",
+   "price": null,
+   "url": "https://www.davidyurman.com/womens/bracelets/classic-cable-station-bracelet-in-sterling-silver-with-diamonds-4mm-B14761DSS.html",
+   "affiliate": {
+    "url": "https://www.davidyurman.com/womens/bracelets/classic-cable-station-bracelet-in-sterling-silver-with-diamonds-4mm-B14761DSS.html?dwvar_B14761DSS_color=DI&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216807-1780010562260-B14761DSSADI.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-buckle-classic-cable-bracelet",
+   "slot": null,
+   "category": "Bracelets",
+   "name": "Buckle Classic Cable Bracelet",
+   "details": "Sterling Silver with 18K Yellow Gold, 5mm",
+   "brand": "David Yurman",
+   "price": null,
+   "url": "https://www.davidyurman.com/womens/bracelets/buckle-classic-cable-bracelet-in-sterling-silver-with-18k-yellow-gold-5mm-B09308+S8.html",
+   "affiliate": {
+    "url": "https://www.davidyurman.com/womens/bracelets/buckle-classic-cable-bracelet-in-sterling-silver-with-18k-yellow-gold-5mm-B09308+S8.html?dwvar_B09308%20S8_color=ZZ&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216677-1780010510370-B09308-S8.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-classic-cable-bracelet",
+   "slot": null,
+   "category": "Bracelets",
+   "name": "Classic Cable Bracelet",
+   "details": "Sterling Silver with 18K Yellow Gold and Pearls, 4mm",
+   "brand": "David Yurman",
+   "price": null,
+   "url": "https://www.davidyurman.com/womens/bracelets/classic-cable-bracelet-in-sterling-silver-with-18k-yellow-gold-4mm-B14711+S8.html",
+   "affiliate": {
+    "url": "https://www.davidyurman.com/womens/bracelets/classic-cable-bracelet-in-sterling-silver-with-18k-yellow-gold-4mm-B14711+S8.html?dwvar_B14711%20S8_color=PE&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216612-1780010482557-B14711-S8BPE.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-the-mariner-drop-huggie",
+   "slot": null,
+   "category": "Earrings",
+   "name": "The Mariner Drop Huggie",
+   "details": null,
+   "brand": "Bracha",
+   "price": null,
+   "url": "https://wearbracha.com/products/the-mariner-drop-huggie",
+   "affiliate": {
+    "url": "https://apiv3.shopmy.us/api/redirect_click?clickId=7989eaa6-7c61-453a-a6db-e6f4a17a5ba9&cid=user-279917-pin-80249357-puser-null-src-web-clk-6oqyuvokCqHTI3&url=https%3A%2F%2Fwearbracha.com%2Fproducts%2Fthe-mariner-drop-huggie%3F_pos%3D1%26utm_source%3DShopMy%26utm_medium%3Daffiliate%26utm_campaign%3DAudrey%20Tindale%20%26utm_content%3DEveryday%20Jewelry%26utm_referrer%3Dshopmy.us",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-70336564-1783619591437-bracha-the-mariner-drop-huggie-123237860%206.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-diana-bracelet-in-white",
+   "slot": null,
+   "category": "Bracelets",
+   "name": "Diana Bracelet in White",
+   "details": null,
+   "brand": "The Emerald Holiday",
+   "price": null,
+   "url": "https://theemeraldholiday.com/products/diana-bracelet-in-white",
+   "affiliate": {
+    "url": "https://theemeraldholiday.com/products/diana-bracelet-in-white?utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-80250370-1787149661645-Bracelet.9606.png",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-yellow-moval-moissanite-ring",
+   "slot": null,
+   "category": "Rings",
+   "name": "Yellow Moval Moissanite Ring",
+   "details": null,
+   "brand": "The Emerald Holiday",
+   "price": null,
+   "url": "https://theemeraldholiday.com/products/yellow-moval-moissanite-enamel-ring-1",
+   "affiliate": {
+    "url": "https://theemeraldholiday.com/products/yellow-moval-moissanite-enamel-ring-1?utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-80250480-1787149685185-BovalchampagneStone.1788.png",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-heirloom-signet-in-cherry",
+   "slot": null,
+   "category": "Rings",
+   "name": "Heirloom Signet in Cherry",
+   "details": null,
+   "brand": "Realfine Studio",
+   "price": null,
+   "url": "https://realfinestudio.com/products/heirloom-signet-in-cherry",
+   "affiliate": {
+    "url": "https://apiv3.shopmy.us/api/redirect_click?clickId=0b725e9f-4839-4237-8690-af6b37172458&cid=user-279917-pin-80250808-puser-null-src-web-clk-oWsSaBmwLHlYFo&url=https%3A%2F%2Frealfinestudio.com%2Fproducts%2Fheirloom-signet-in-cherry%3Futm_source%3DShopMy%26utm_medium%3Daffiliate%26utm_campaign%3DAudrey%20Tindale%20%26utm_content%3DEveryday%20Jewelry%26utm_referrer%3Dshopmy.us",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-80250808-1787149755106-4_a02.png",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "shopmy-10-ct-pear-cut-lab-grown-diamond-bangle-east-wes",
+   "slot": null,
+   "category": "Bracelets",
+   "name": "10 CT Pear Cut Lab Grown Diamond Bangle, East West Bracelet, 14K White Gold",
+   "details": null,
+   "brand": "Etsy",
+   "price": null,
+   "url": "https://www.etsy.com/listing/4532472449/10-ct-pear-cut-lab-grown-diamond-bangle",
+   "affiliate": {
+    "url": "https://click.linksynergy.com/deeplink?id=8yaPBDQV8ls&mid=54064&u1=user-279917-pin-94322107-puser-null-src-web-clk-QSf7DHA3BvFEAd&murl=https%3A%2F%2Fwww.etsy.com%2Flisting%2F4532472449%2F10-ct-pear-cut-lab-grown-diamond-bangle%3Fref%3Dshare_ios_native_control",
+    "network": "shopmy",
+    "collection": "Everyday Finds"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-94322107-1791985345596-il_794xN.8259171171_23cy.jpg",
+   "cutout": null,
+   "tags": [
+    "jewelry",
+    "everyday"
+   ],
+   "source": "shopmy:5529771",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-zebra-shift-mini-dress-in-olive",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Zebra Shift Mini Dress in Olive",
+   "details": null,
+   "brand": "Bohemian Traders",
+   "retailer": "Bohemian Traders",
+   "price": null,
+   "url": "https://outlet.bohemiantraders.com/zebra-shift-mini-dress-in-olive/",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49983268-1774881164353-1_campaign__16046.1752170771.600.600__82726.1772120170.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-aravine-dress-in-buttercream",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Aravine Dress in Buttercream",
+   "details": null,
+   "brand": "Revolve",
+   "retailer": "Revolve",
+   "price": null,
+   "url": "https://go.shopmy.us/p-50001543",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-50001543",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49720417-1774717728954-AXIS-WD974_V1.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-topshop-poplin-ruched-neck-maxi-sundress-in-choc",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Topshop poplin ruched neck maxi sundress in chocolate",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-50001547",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-50001547",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/topshop-poplin-ruched-neck-maxi-sundress-in-chocolate/209107236-1-chocolate?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-long-textured-pleated-striped-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Long Textured Pleated Striped Dress",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/long-textured-pleated-striped-dress-p08779153.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49353368-1774533491116-08779153086-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-pleated-lace-dress-zw-collection",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Pleated Lace Dress ZW Collection",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/pleated-lace-dress-zw-collection-p07521056.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49151690-1774442199130-07521056712-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-short-zebra-print-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Short Zebra Print Dress",
+   "details": null,
+   "brand": "Mango",
+   "retailer": "Mango",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144498",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144498",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-62007894-1780363561626-27037803-99-002",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-asos-design-poplin-ruched-scoop-neck-midaxi-sund",
+   "slot": null,
+   "category": "Dresses",
+   "name": "ASOS DESIGN poplin ruched scoop neck midaxi sundress in pistachio green",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144500",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144500",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/asos-design-poplin-ruched-scoop-neck-midaxi-sundress-in-pistachio-green/209965320-1-pistachiogreen?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-cala-de-la-cruz-rhoda-linen-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Cala de la Cruz Rhoda Linen Mini Dress",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144504",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144504",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-62007515-1780363468518-4142935730071_079_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-endless-rose-strapless-bubble-hem-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Endless Rose Strapless Bubble-Hem Mini Dress",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144507",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144507",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61722905-1780257849884-4130368730247_560_b14",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-emmy-short-sleeve-swing-mini-dress-by-maeve",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Emmy Short-Sleeve Swing Mini Dress by Maeve",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144509",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144509",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61722827-1780257822452-4130647160200_529_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-maeve-poplin-bubble-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Maeve Poplin Bubble Mini Dress",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144514",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144514",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61722700-1780257781929-4130647160317_010_b14",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-tilly-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Tilly Mini Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144527",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144527",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61361560-1780075686424-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-scorching-hot-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Scorching Hot Mini Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144532",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144532",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61360746-1780075480043-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-striped-knit-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Striped Knit Mini Dress",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/striped-knit-mini-dress-p02142175.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61322256-1780065662612-02142175500-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-peplum-volume-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Peplum Volume Dress",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/peplum-volume-dress-p05039241.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61094331-1779976856580-05039241716-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-belted-striped-halter-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Belted Striped Halter Dress",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/striped-halter-dress-with-belt-p05063353.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61094207-1779976803082-05063353178-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-embroidered-textured-midi-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Embroidered Textured Midi Dress",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/embroidered-textured-midi-dress-p01821051.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61092823-1779976331054-01821051712-000-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-love-letters-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Love Letters Mini Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144560",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144560",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61087939-1779974785257-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-arianne-elmy-good-luck-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Arianne Elmy Good Luck Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144561",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144561",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61087600-1779974679185-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-sabeen-tube-midi-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Sabeen Tube Midi Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144566",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144566",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61087334-1779974588027-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-to-the-moon-maxi-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "To The Moon Maxi Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144567",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144567",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61087193-1779974535821-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-breezy-linen-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Breezy Linen Mini Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144577",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144577",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-60987266-1779920906313-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-essential-extreme-tee-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Essential Extreme Tee Mini Dress",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144590",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144590",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-59674450-1779370657314-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-ruffle-trim-scoopneck-eyelet-mini-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Ruffle-trim scoopneck eyelet mini dress",
+   "details": null,
+   "brand": "J.Crew",
+   "retailer": "J.Crew",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144599",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144599",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-58834445-1779032754009-CS547_WT0002_m",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-mackenzie-dress-in-hampton",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Mackenzie Dress in Hampton",
+   "details": null,
+   "brand": "Resa",
+   "retailer": "Resa",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144604",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144604",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-58498331-1778850612081-mackenzie-dress-in-hampton-9238063.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-cece-dress-in-solei",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Cece Dress in Solei",
+   "details": null,
+   "brand": "Resa",
+   "retailer": "Resa",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144611",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144611",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-57478764-1778422762603-cece-dress-in-solei-5976026.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-dresses-siempre-square-neck-scarf-maxi-dress",
+   "slot": null,
+   "category": "Dresses",
+   "name": "Siempre Square-Neck Scarf Maxi Dress",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144616",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144616",
+    "network": "shopmy",
+    "collection": "Spring Dresses"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-55668621-1777562822723-4130974370031_144_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4590791",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-ruffle-trim-top-in-gramercy-linen-blend",
+   "slot": null,
+   "category": "Tops",
+   "name": "Ruffle-trim top in Gramercy linen blend",
+   "details": null,
+   "brand": "J.Crew",
+   "retailer": "J.Crew",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49367955",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49367955",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49367034-1774537887986-CT110_BK0001",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-bell-sleeve-button-up-shirt-in-bandana-print",
+   "slot": null,
+   "category": "Tops",
+   "name": "Bell-sleeve button-up shirt in bandana print",
+   "details": null,
+   "brand": "J.Crew",
+   "retailer": "J.Crew",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49367958",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49367958",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49366507-1774537705981-CT096_PT9700_m",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-balloon-poplin-shirt",
+   "slot": null,
+   "category": "Tops",
+   "name": "Balloon Poplin Shirt",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/balloon-poplin-shirt-p02165534.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49367961-1774538161214-02165534150-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-zw-collection-plaid-linen-shirt",
+   "slot": null,
+   "category": "Tops",
+   "name": "ZW Collection Plaid Linen Shirt",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/zw-collection-plaid-linen-shirt-p06094045.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49367963-1774538162095-06094045500-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-balloon-sleeve-lace-trim-shirt",
+   "slot": null,
+   "category": "Tops",
+   "name": "Balloon Sleeve Lace Trim Shirt",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/insert-balloon-sleeve-shirt-p04387027.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49367967-1774538163982-04387027250-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-asymmetric-structure-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Asymmetric Structure Top",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/asymmetric-structured-top-p05584154.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49353450-1774533529274-05584154717-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-satin-tie-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Satin Tie Top",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/satin-bow-top-p07484078.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49367997-1774538169038-07484078511-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-slim-satin-short-sleeve-blouse",
+   "slot": null,
+   "category": "Tops",
+   "name": "Slim Satin Short-Sleeve Blouse",
+   "details": null,
+   "brand": "Abercrombie & Fitch",
+   "retailer": "Abercrombie & Fitch",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368002",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368002",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49280958-1774482301655-KIC_140-6177-00110-900_model1",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-button-through-lace-trim-tank",
+   "slot": null,
+   "category": "Tops",
+   "name": "Button-Through Lace-Trim Tank",
+   "details": null,
+   "brand": "Abercrombie & Fitch",
+   "retailer": "Abercrombie & Fitch",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368006",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368006",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49281743-1774482593335-KIC_140-6043-00463-167_model1",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-a-f-bella-2-in-1-reversible-tie-front-cami",
+   "slot": null,
+   "category": "Tops",
+   "name": "A&F Bella 2-in-1 Reversible Tie-Front Cami",
+   "details": null,
+   "brand": "Abercrombie & Fitch",
+   "retailer": "Abercrombie & Fitch",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368009",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368009",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49283081-1774483064991-KIC_140-6047-00460-227_model1",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-pilcro-double-layer-tank-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Pilcro Double Layer Tank Top",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368034",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368034",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49165891-1774447655533-4148920170043_010_b14",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-embroidered-plaid-bow-top-set",
+   "slot": null,
+   "category": "Tops",
+   "name": "Embroidered Plaid Bow Top Set",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/embroidered-plaid-top-with-bows-set-p02346902.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49147535-1774440053432-02346902064-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-asos-design-corset-waist-tee-in-chocolate-and-pi",
+   "slot": null,
+   "category": "Tops",
+   "name": "ASOS DESIGN corset waist tee in chocolate and pink stripe",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368081",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368081",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/asos-design-corset-waist-tee-in-chocolate-and-pink-stripe/210139312-1-pinkchocstripe?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-topshop-draped-high-neck-top-with-tie-back-in-bl",
+   "slot": null,
+   "category": "Tops",
+   "name": "Topshop draped high neck top with tie back in blue stripes",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368083",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368083",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/topshop-draped-high-neck-top-with-tie-back-in-blue-stripes/209109543-1-bluestripe?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-asos-design-tie-waisted-detail-short-sleeve-top-",
+   "slot": null,
+   "category": "Tops",
+   "name": "ASOS DESIGN tie waisted detail short sleeve top in white",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368088",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368088",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/asos-design-tie-waisted-detail-short-sleeve-top-in-white/209082916-1-white?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-asos-design-shirred-angel-sleeve-top-in-buttermi",
+   "slot": null,
+   "category": "Tops",
+   "name": "ASOS DESIGN shirred angel sleeve top in buttermilk polka dots",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368093",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368093",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/asos-design-shirred-angel-sleeve-top-in-buttermilk-polka-dots/210377410-1-buttermilkpolkadot?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-miller-top-choc-pinstripe",
+   "slot": null,
+   "category": "Tops",
+   "name": "Miller Top (Choc Pinstripe)",
+   "details": null,
+   "brand": "Runway Scout",
+   "retailer": "Runway Scout",
+   "price": null,
+   "url": "https://runwayscout.com/products/miller-top-choc-pinstripe",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49058289-1774385161347-Sunday-Diary-_0000s_0003_LeniAliStudios_20260303_RunwayScout_Mari__DSF6188_0cf2c8a3-8a8f-4d22-bafe-8336d23dcd8b.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-maeve-shirred-corset-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Maeve Shirred Corset Top",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368099",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368099",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49054021-1774383989704-4112937830065_011_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-organic-cotton-poplin-big-shirt",
+   "slot": null,
+   "category": "Tops",
+   "name": "Organic Cotton Poplin Big Shirt",
+   "details": null,
+   "brand": "Gap",
+   "retailer": "Gap",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368107",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368107",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "assets/products/placeholder-piece.svg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636"
+  },
+  {
+   "id": "sm-tops-lace-voile-peplum-crop-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Lace Voile Peplum Crop Top",
+   "details": null,
+   "brand": "Gap",
+   "retailer": "Gap",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368109",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368109",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "assets/products/placeholder-piece.svg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636"
+  },
+  {
+   "id": "sm-tops-lace-trim-peplum-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Lace-Trim Peplum Top",
+   "details": null,
+   "brand": "Gap",
+   "retailer": "Gap",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368120",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368120",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "assets/products/placeholder-piece.svg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636"
+  },
+  {
+   "id": "sm-tops-riley-off-the-shoulder-knit-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Riley Off-The-Shoulder Knit Top",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368133",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368133",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48989178-1774366525885-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-we-the-free-have-a-nice-day-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "We The Free Have A Nice Day Top",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368143",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368143",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48988952-1774366465786-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-true-romance-tank",
+   "slot": null,
+   "category": "Tops",
+   "name": "True Romance Tank",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368150",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368150",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48981498-1774364510333-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-harper-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Harper Top",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368152",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368152",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48977048-1774363238189-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-simonmiller-knit-striped-short-sleeve-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "SIMONMILLER Knit Striped Short-Sleeve Top",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368167",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368167",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48779463-1774270954509-4139954760150_546_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-esthe-twisted-asymmetrical-one-shoulder-tee",
+   "slot": null,
+   "category": "Tops",
+   "name": "ESTHE Twisted Asymmetrical One-Shoulder Tee",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368170",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368170",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48779555-1774271026624-4112962040003_544_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-by-anthropologie-sleeveless-high-neck-lace-inset",
+   "slot": null,
+   "category": "Tops",
+   "name": "By Anthropologie Sleeveless High-Neck Lace-Inset Blouse",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368192",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368192",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48779480-1774270969303-4110578570133_546_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-by-anthropologie-printed-scarf-poncho",
+   "slot": null,
+   "category": "Tops",
+   "name": "By Anthropologie Printed Scarf Poncho",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368194",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368194",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48781897-1774272519792-107395089_038_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-clara-scarf-neck-printed-v-neck-cami-by-maeve",
+   "slot": null,
+   "category": "Tops",
+   "name": "Clara Scarf-Neck Printed V-Neck Cami by Maeve",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49368196",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49368196",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48779738-1774271185567-4110647160090_586_b14",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-peter-pan-collar-blouse",
+   "slot": null,
+   "category": "Tops",
+   "name": "Peter Pan Collar Blouse",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/peter-pan-collar-blouse-p08372030.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49368200-1774538240040-08372030250-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-the-blaire-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "The Blaire Top",
+   "details": null,
+   "brand": "Madewell",
+   "retailer": "Madewell",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923161",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923161",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49899133-1774824691851-NZ459_WT0005_m",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-embroidered-pintuck-high-neck-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Embroidered Pintuck High-Neck Top",
+   "details": null,
+   "brand": "Madewell",
+   "retailer": "Madewell",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923162",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923162",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49899058-1774824657391-NZ462_WT0005_m",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-iris-embroidered-sweatshirt",
+   "slot": null,
+   "category": "Tops",
+   "name": "Iris Embroidered Sweatshirt",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923166",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923166",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49898845-1774824561061-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-tops-asos-design-floaty-mesh-flutter-sleeve-top-with-",
+   "slot": null,
+   "category": "Tops",
+   "name": "ASOS DESIGN floaty mesh flutter sleeve top with tie back detail in brown and white polka dot",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923169",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923169",
+    "network": "shopmy",
+    "collection": "Spring Tops"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/asos-design-floaty-mesh-flutter-sleeve-top-with-tie-back-detail-in-brown-and-white-polka-dot/209904485-1-brownandwhite?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4538636",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-asics-gel-cumulus-16-sneaker",
+   "slot": null,
+   "category": "Shoes",
+   "name": "ASICS Gel Cumulus 16 Sneaker",
+   "details": null,
+   "brand": "Urban Outfitters",
+   "retailer": "Urban Outfitters",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811262",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811262",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49807970-1774782808237-104414180_005_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-new-balance-1906r-sneaker",
+   "slot": null,
+   "category": "Shoes",
+   "name": "New Balance 1906R Sneaker",
+   "details": null,
+   "brand": "Urban Outfitters",
+   "retailer": "Urban Outfitters",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811270",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811270",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49701632-1774708555817-100076983_004_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-geni-flats-navy-mesh",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Geni Flats Navy Mesh",
+   "details": null,
+   "brand": "Dolce Vita",
+   "retailer": "Dolce Vita",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811278",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811278",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49539544-1774622231424-DOLCEVITA-FLAT_GENI_NAVYMESH-02.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-blayze-sandals-red-leather",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Blayze Sandals Red Leather",
+   "details": null,
+   "brand": "Dolce Vita",
+   "retailer": "Dolce Vita",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811280",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811280",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49539457-1774622193230-DOLCEVITA-SANDAL_BLAYZE_DKREDLEATHER-02.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-brevel-vinyl-heels-dk-brown-jelly",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Brevel Vinyl Heels Dk Brown Jelly",
+   "details": null,
+   "brand": "Dolce Vita",
+   "retailer": "Dolce Vita",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811284",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811284",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49539336-1774622143358-DOLCEVITA-HEEL_BREVELVINYL_DKBROWNJELLY-02.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-brevel-vinyl-heels-tortoise-jelly",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Brevel Vinyl Heels Tortoise Jelly",
+   "details": null,
+   "brand": "Dolce Vita",
+   "retailer": "Dolce Vita",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811286",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811286",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49539278-1774622123104-DOLCEVITA-HEEL_BREVELVINYL_TORTOISEJELLY-02.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-juny-sandals-black-leather",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Juny Sandals Black Leather",
+   "details": null,
+   "brand": "Dolce Vita",
+   "retailer": "Dolce Vita",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811297",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811297",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49459428-1774567292621-DOLCEVITA-SANDAL_JUNY_BLACKLEATHER-02.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-kika",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Kika",
+   "details": null,
+   "brand": "Pêche",
+   "retailer": "Pêche",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811336",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811336",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-40488231-1769612824351-kika-1_1333x.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-havaianas-slim-square-flip-flops",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Havaianas Slim Square Flip Flops",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811343",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811343",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-46528377-1773065673465-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-jelly-mules-for-women",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Jelly Mules for Women",
+   "details": null,
+   "brand": "Old Navy",
+   "retailer": "Old Navy",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811346",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811346",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "assets/products/placeholder-piece.svg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310"
+  },
+  {
+   "id": "sm-shoes-asics-gel-kayano-20-sneakers",
+   "slot": null,
+   "category": "Shoes",
+   "name": "ASICS GEL-KAYANO 20 Sneakers",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811352",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811352",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-42146824-1770582631543-",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-matisse-exclusive-terry-platform-heeled-sandals",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Matisse Exclusive Terry Platform Heeled Sandals",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811354",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811354",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48782932-1774273150708-96540398_100_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-intentionally-blank-buckle-mules",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Intentionally Blank Buckle Mules",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811355",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811355",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48782628-1774272992420-104761341_020_b14",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-braided-ballet-flats",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Braided Ballet Flats",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://www.zara.com/us/en/braided-ballet-flats-p12532710.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49811358-1774786865204-12532710700-p.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-bibi-lou-netted-jelly-mules",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Bibi Lou Netted Jelly Mules",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811359",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811359",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-48783009-1774273189248-104904206_259_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-adidas-adistar-control-5-sneaker",
+   "slot": null,
+   "category": "Shoes",
+   "name": "adidas Adistar Control 5 Sneaker",
+   "details": null,
+   "brand": "Nordstrom",
+   "retailer": "Nordstrom",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49829047",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49829047",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/0e3144b4-20c0-4039-8b06-3312f477c3f1_C0722B69-3F1F-4ED2-9F00-C2712810F0D0.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-kitten-heeled-strappy-sandals-with-plastic-beads",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Kitten-Heeled Strappy Sandals with Plastic Beads",
+   "details": null,
+   "brand": "H&M",
+   "retailer": "H&M",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144976",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144976",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/pretty-prod-1777249142954",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-shoes-jeffrey-campbell-islara-kitten-heel-slide-sandal",
+   "slot": null,
+   "category": "Shoes",
+   "name": "Jeffrey Campbell Islara Kitten Heel Slide Sandal",
+   "details": null,
+   "brand": "Nordstrom",
+   "retailer": "Nordstrom",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144978",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144978",
+    "network": "shopmy",
+    "collection": "Spring Shoes"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-55467359-1777479121112-235d02f2-a701-447b-83fd-a7549b06c75a.jpeg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575310",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-polo-play-striped-canvas-messenger-bag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Polo Play Striped Canvas Messenger Bag",
+   "details": null,
+   "brand": "Ralph Lauren",
+   "retailer": "Ralph Lauren",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811108",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811108",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49810263-1774786055416-s7-AI428P05471001_lifestyle",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-zozina-shoulder-bag-in-ibiza-turquoise",
+   "slot": null,
+   "category": "Bags",
+   "name": "Zozina Shoulder Bag in Ibiza Turquoise",
+   "details": null,
+   "brand": "Revolve",
+   "retailer": "Revolve",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811114",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811114",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49749232-1774731122254-CULG-WY416_V1.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-alora-bag-in-you-re-an-animal",
+   "slot": null,
+   "category": "Bags",
+   "name": "Alora Bag in You're An Animal",
+   "details": null,
+   "brand": "Revolve",
+   "retailer": "Revolve",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811115",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811115",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49720060-1774717550180-LSPA-WY66_V1.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-kenzie-woven-raffia-top-handle-bag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Kenzie Woven Raffia Top Handle Bag",
+   "details": null,
+   "brand": "Loeffler Randall",
+   "retailer": "Nordstrom",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811122",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811122",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49621968-1774647028648-87f353cc-7dc7-4a9c-8694-9fa9e76db966.jpeg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-the-tokyo-shopper-olive",
+   "slot": null,
+   "category": "Bags",
+   "name": "The Tokyo Shopper - Olive",
+   "details": null,
+   "brand": "Parker Thatch",
+   "retailer": "Parker Thatch",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811128",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811128",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49589554-1774636675637-260316-PT-98.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-selene-handbag-zebra-mesh",
+   "slot": null,
+   "category": "Bags",
+   "name": "Selene Handbag Zebra Mesh",
+   "details": null,
+   "brand": "Dolce Vita",
+   "retailer": "Dolce Vita",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811131",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811131",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49539136-1774622074424-DOLCEVITA-TOTE_SELENE_ZEBRA_4_1.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-topshop-gracie-grab-bag-in-chartreuse",
+   "slot": null,
+   "category": "Bags",
+   "name": "Topshop Gracie grab bag in chartreuse",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811141",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811141",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/topshop-gracie-grab-bag-in-chartreuse/209658360-1-yellow?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-topshop-gordan-clutch-with-handle-in-burnt-orang",
+   "slot": null,
+   "category": "Bags",
+   "name": "Topshop Gordan clutch with handle in burnt orange",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811144",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811144",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/topshop-gordan-clutch-with-handle-in-burnt-orange/209891425-1-burntorange?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-topshop-gordan-clutch-with-handle-in-blue",
+   "slot": null,
+   "category": "Bags",
+   "name": "Topshop Gordan clutch with handle in blue",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811151",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811151",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/topshop-gordan-clutch-with-handle-in-blue/209891440-1-blue?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-handmade-seashell-beaded-silk-shoulder-bag-purse",
+   "slot": null,
+   "category": "Bags",
+   "name": "Handmade Seashell Beaded Silk Shoulder Bag/Purse",
+   "details": null,
+   "brand": "Etsy",
+   "retailer": "Etsy",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811164",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811164",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49424108-1774554176075-il_794xN.7643998912_pssb.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-farm-rio-slouchy-scarf-bag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Farm Rio Slouchy Scarf Bag",
+   "details": null,
+   "brand": "Anthropologie",
+   "retailer": "Anthropologie",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811169",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811169",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49414198-1774551155437-98928971_049_b",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-domino-organic-cotton-tobacco-diamond",
+   "slot": null,
+   "category": "Bags",
+   "name": "Domino Organic Cotton - Tobacco & Diamond",
+   "details": null,
+   "brand": "Monty",
+   "retailer": "Monty",
+   "price": null,
+   "url": "https://bagsbymonty.com/products/domino-organic-cotton-tobacco-diamond",
+   "affiliate": null,
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49374702-1774540210397-Domino_Organic_Cotton_Tobacco_Diamond_Front1.webp",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-small-stash-bag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Small Stash Bag",
+   "details": null,
+   "brand": "Veronica Beard",
+   "retailer": "Nordstrom",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49829572",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49829572",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49829218-1774796860886-f244e394-5285-40a4-ac17-f42083376aa5.jpeg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-the-signature-woven-shoulder-bag",
+   "slot": null,
+   "category": "Bags",
+   "name": "The Signature Woven Shoulder Bag",
+   "details": null,
+   "brand": "Madewell",
+   "retailer": "Madewell",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49922776",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49922776",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49899208-1774824728680-NT928_BL0311_ld",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-beaded-handbag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Beaded Handbag",
+   "details": null,
+   "brand": "Mango",
+   "retailer": "Mango",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144728",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144728",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-62143530-1780422353104-37041332-30-016",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-fish-bag-in-natural",
+   "slot": null,
+   "category": "Bags",
+   "name": "Fish Bag in Natural",
+   "details": null,
+   "brand": "Simon Miller",
+   "retailer": "Simon Miller",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144740",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144740",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-59675149-1779370907279-Frame_30959.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-rainbow-crochet-tote-bag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Rainbow Crochet Tote Bag",
+   "details": null,
+   "brand": "DHgate",
+   "retailer": "DHgate",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144768",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144768",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-56182872-1777827208688-78c35219-4a36-48f8-bd74-b29313eca4e1.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-fish-shaped-crossbody-bag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Fish-shaped Crossbody Bag",
+   "details": null,
+   "brand": "H&M",
+   "retailer": "H&M",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144780",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144780",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-55553752-1777502271585-36111159d0b5a1496d470e96bf44dbaecb6ebf86.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-jelly-handbag",
+   "slot": null,
+   "category": "Bags",
+   "name": "Jelly Handbag",
+   "details": null,
+   "brand": "H&M",
+   "retailer": "H&M",
+   "price": null,
+   "url": "https://go.shopmy.us/p-62144783",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-62144783",
+    "network": "shopmy",
+    "collection": "Spring Bags"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-55557341-1777503464615-d197877288d0aa00e35e2e7395f03c4f683c8e97.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575298",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-vibrant-pastel-fish-necklace",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Vibrant Pastel Fish Necklace",
+   "details": null,
+   "brand": "Hannah B",
+   "retailer": "Hannah B",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811413",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811413",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49534578-1774620716372-2026-02-2517-53-02_B_R8_S4.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-turquoise-and-red-jasper-necklace",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Turquoise and Red Jasper Necklace",
+   "details": null,
+   "brand": "Hannah B",
+   "retailer": "Hannah B",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811416",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811416",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49534210-1774620595041-2026-02-2517-52-35_B_R8_S4.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-green-fish-gemstone-necklace",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Green Fish Gemstone Necklace",
+   "details": null,
+   "brand": "Hannah B",
+   "retailer": "Hannah B",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811417",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811417",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49534129-1774620566760-2026-02-0511-48-28_B_R8_S4.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-teagan-threaded-pearl-earrings-gold-pearl",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Teagan Threaded Pearl Earrings - Gold/Pearl",
+   "details": null,
+   "brand": "BaubleBar",
+   "retailer": "BaubleBar",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811426",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811426",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49415014-1774551388903-147512_SS_01_1.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-fallon-14k-gold-semi-precious-earrings-turquoise",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Fallon 14K Gold Semi-Precious Earrings - Turquoise",
+   "details": null,
+   "brand": "BaubleBar",
+   "retailer": "BaubleBar",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811427",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811427",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49414930-1774551369594-150870_G_01.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-joan-semi-precious-necklace-red-jasper",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Joan Semi-Precious Necklace - Red Jasper",
+   "details": null,
+   "brand": "BaubleBar",
+   "retailer": "BaubleBar",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811429",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811429",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49414750-1774551310478-138061_SS_01.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-oc-baroque-pearl-collar",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "OC Baroque Pearl Collar",
+   "details": null,
+   "brand": "Logan Tay",
+   "retailer": "Logan Tay",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811434",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811434",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49396712-1774546364409-OCBaroquePearlCollar.png",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-navy-pearl-anklet",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Navy Pearl Anklet",
+   "details": null,
+   "brand": "Logan Tay",
+   "retailer": "Logan Tay",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811438",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811438",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49396632-1774546340992-charm-background-removed_bf590693-158f-431c-b249-048242f23a35.png",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-abby-pearl-cuff-earring",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Abby Pearl Cuff Earring",
+   "details": null,
+   "brand": "Logan Tay",
+   "retailer": "Logan Tay",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811440",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811440",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49390077-1774544507450-AbbyPearlCuffEarring.png",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-jewelry-maddy-bezel-earrings",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Maddy Bezel Earrings",
+   "details": null,
+   "brand": "Logan Tay",
+   "retailer": "Logan Tay",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49811443",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49811443",
+    "network": "shopmy",
+    "collection": "Spring Jewelry"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49389543-1774544378261-charm-background-removed_1.png",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4575316",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-pjs-spicy-dan-pj-set-in-pepper",
+   "slot": null,
+   "category": "Sleepwear",
+   "name": "Spicy Dan Pj Set in Pepper",
+   "details": null,
+   "brand": "Cozyland",
+   "retailer": "Cozyland",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923111",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923111",
+    "network": "shopmy",
+    "collection": "Spring PJs"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-41501139-1770216043466-baby-chili-top.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4584505",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-pjs-suzie-pj-set-in-bizzy-bees",
+   "slot": null,
+   "category": "Sleepwear",
+   "name": "Suzie Pj Set in Bizzy Bees",
+   "details": null,
+   "brand": "Cozyland",
+   "retailer": "Cozyland",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923112",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923112",
+    "network": "shopmy",
+    "collection": "Spring PJs"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49897963-1774824166439-suzie-bee.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4584505",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-pjs-baby-jean-tee-in-rainbow-dream",
+   "slot": null,
+   "category": "Sleepwear",
+   "name": "Baby Jean Tee In Rainbow Dream",
+   "details": null,
+   "brand": "Cozyland",
+   "retailer": "Cozyland",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923118",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923118",
+    "network": "shopmy",
+    "collection": "Spring PJs"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49897867-1774824131945-babyjeanrainbow_front.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4584505",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-pjs-suzie-pj-set-in-juicy-tomatoes",
+   "slot": null,
+   "category": "Sleepwear",
+   "name": "Suzie Pj Set in Juicy Tomatoes",
+   "details": null,
+   "brand": "Cozyland",
+   "retailer": "Cozyland",
+   "price": null,
+   "url": "https://go.shopmy.us/p-49923124",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-49923124",
+    "network": "shopmy",
+    "collection": "Spring PJs"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-49897830-1774824114214-suzie-tomatoes_4c3c4d9a-c930-4e84-be0f-c2d8c3c55cb7.jpg",
+   "cutout": null,
+   "tags": [
+    "spring"
+   ],
+   "source": "shopmy:collection/4584505",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-latest-mini-maison-belt-in-taurillon-leather-pre-owned",
+   "slot": null,
+   "category": "Belts",
+   "name": "Mini Maison Belt in Taurillon Leather (Pre-Owned)",
+   "details": null,
+   "brand": "Celine",
+   "price": 2308,
+   "url": "https://shopmy.us/shop/product/3617420?Curator_id=279917",
+   "affiliate": {
+    "url": "https://shopmy.us/shop/product/3617420?Curator_id=279917",
+    "network": "shopmy",
+    "collection": "Latest"
+   },
+   "commentary": "",
+   "image": "assets/products/placeholder-piece.svg",
+   "cutout": null,
+   "tags": [
+    "latest"
+   ],
+   "source": "shopmy:shop/audreytindale"
+  },
+  {
+   "id": "sm-latest-hair-scarf-and-barrette",
+   "slot": null,
+   "category": "Scarves & Wraps",
+   "name": "Hair Scarf and Barrette",
+   "details": null,
+   "brand": "By Anthropologie",
+   "price": 19.95,
+   "url": "https://shopmy.us/shop/product/3653261?Curator_id=279917",
+   "affiliate": {
+    "url": "https://shopmy.us/shop/product/3653261?Curator_id=279917",
+    "network": "shopmy",
+    "collection": "Latest"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/pretty-prod-1788922230735",
+   "cutout": null,
+   "tags": [
+    "latest"
+   ],
+   "source": "shopmy:shop/audreytindale",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-latest-fringed-satin-scarf",
+   "slot": null,
+   "category": "Scarves & Wraps",
+   "name": "Fringed Satin Scarf",
+   "details": null,
+   "brand": "Zara",
+   "price": 39.9,
+   "url": "https://shopmy.us/shop/product/1990929?Curator_id=279917",
+   "affiliate": {
+    "url": "https://shopmy.us/shop/product/1990929?Curator_id=279917",
+    "network": "shopmy",
+    "collection": "Latest"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/pretty-prod-1771620068891",
+   "cutout": null,
+   "tags": [
+    "latest"
+   ],
+   "source": "shopmy:shop/audreytindale",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-latest-leather-rodeo-buckle-belt",
+   "slot": null,
+   "category": "Belts",
+   "name": "Leather & Rodeo-Buckle Belt",
+   "details": null,
+   "brand": "Ralph Lauren",
+   "price": 1138,
+   "url": "https://shopmy.us/shop/product/375219?Curator_id=279917",
+   "affiliate": {
+    "url": "https://shopmy.us/shop/product/375219?Curator_id=279917",
+    "network": "shopmy",
+    "collection": "Latest"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/pretty-prod-1755687705662",
+   "cutout": null,
+   "tags": [
+    "latest"
+   ],
+   "source": "shopmy:shop/audreytindale",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-latest-anine-bing-x-tecovas-plaque-buckle-belt",
+   "slot": null,
+   "category": "Belts",
+   "name": "Anine Bing x Tecovas Plaque Buckle Belt",
+   "details": null,
+   "brand": "ANINE BING",
+   "price": 195,
+   "url": "https://shopmy.us/shop/product/4394057?Curator_id=279917",
+   "affiliate": {
+    "url": "https://shopmy.us/shop/product/4394057?Curator_id=279917",
+    "network": "shopmy",
+    "collection": "Latest"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/pretty-prod-1793807392461",
+   "cutout": null,
+   "tags": [
+    "latest"
+   ],
+   "source": "shopmy:shop/audreytindale",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-latest-cashsoft-oversized-v-neck-sweater",
+   "slot": null,
+   "category": "Sweaters",
+   "name": "Cashsoft Oversized V-Neck Sweater",
+   "details": null,
+   "brand": "GAP",
+   "price": 34,
+   "url": "https://shopmy.us/shop/product/211424?Curator_id=279917",
+   "affiliate": {
+    "url": "https://shopmy.us/shop/product/211424?Curator_id=279917",
+    "network": "shopmy",
+    "collection": "Latest"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/pretty-prod-1760024194632",
+   "cutout": null,
+   "tags": [
+    "latest"
+   ],
+   "source": "shopmy:shop/audreytindale",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-latest-manhattan-32-bootcut-jeans",
+   "slot": null,
+   "category": "Jeans",
+   "name": "Manhattan 32\" Bootcut Jeans",
+   "details": null,
+   "brand": "Paige",
+   "price": 224.1,
+   "url": "https://shopmy.us/shop/product/1889425?Curator_id=279917",
+   "affiliate": {
+    "url": "https://shopmy.us/shop/product/1889425?Curator_id=279917",
+    "network": "shopmy",
+    "collection": "Latest"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/uploads/d635b441-3651-41b3-b00f-defa7e04bf435691E77-C612_02.jpg",
+   "cutout": null,
+   "tags": [
+    "latest"
+   ],
+   "source": "shopmy:shop/audreytindale",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-amante-sasha",
+   "slot": null,
+   "category": "Bags",
+   "name": "Sasha Tiger Print Fringe Bag",
+   "details": "Handmade evening clutch",
+   "brand": "Amante Collection",
+   "retailer": "Amante Collection",
+   "price": 150,
+   "currency": "USD",
+   "url": "https://amantecollection.shop/products/sasha?variant=53153294287160&utm_source=shopmy",
+   "affiliate": {
+    "url": "https://amantecollection.shop/products/sasha?variant=53153294287160&utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Getting Dressed video"
+   },
+   "commentary": "",
+   "image": "assets/products/amante-sasha.jpg",
+   "cutout": null,
+   "tags": [
+    "video"
+   ],
+   "source": "montage:getting-dressed",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-gldnprkr-camille-pouch",
+   "slot": null,
+   "category": "Bags",
+   "name": "The Camille Pouch, Full",
+   "details": "Palm",
+   "brand": "gldn.prkr",
+   "retailer": "gldn.prkr",
+   "price": 110,
+   "currency": "USD",
+   "url": "https://gldnprkr.com/products/the-camille-pouch-volume-02-island-collection-copy?utm_source=shopmy",
+   "affiliate": {
+    "url": "https://gldnprkr.com/products/the-camille-pouch-volume-02-island-collection-copy?utm_source=shopmy",
+    "network": "shopmy",
+    "collection": "Getting Dressed video"
+   },
+   "commentary": "",
+   "image": "assets/products/gldnprkr-camille-pouch.jpg",
+   "cutout": null,
+   "tags": [
+    "video"
+   ],
+   "source": "montage:getting-dressed",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-bags-etsy-feather-crochet-clutch",
+   "slot": null,
+   "category": "Bags",
+   "name": "Feather Crochet Clutch Handbag",
+   "details": null,
+   "brand": "Etsy",
+   "retailer": "Etsy",
+   "price": null,
+   "url": "https://click.linksynergy.com/deeplink?id=8yaPBDQV8ls&mid=54064&u1=user-279917-pin-105556618-puser-null-src-web-clk-vbMyEBsSK7xrFu&murl=https%3A%2F%2Fwww.etsy.com%2Flisting%2F4600296157%2Ffeather-crochet-clutch-handbag-custom%3Fref%3Dshare_ios_native_control",
+   "affiliate": {
+    "url": "https://click.linksynergy.com/deeplink?id=8yaPBDQV8ls&mid=54064&u1=user-279917-pin-105556618-puser-null-src-web-clk-vbMyEBsSK7xrFu&murl=https%3A%2F%2Fwww.etsy.com%2Flisting%2F4600296157%2Ffeather-crochet-clutch-handbag-custom%3Fref%3Dshare_ios_native_control",
+    "network": "shopmy",
+    "collection": "Getting Dressed video"
+   },
+   "commentary": "",
+   "image": "assets/products/etsy-feather-crochet-clutch.svg",
+   "_imageDoc": "PLACEHOLDER drawing; Etsy blocks downloads. Swap for the listing photo.",
+   "cutout": null,
+   "tags": [
+    "video"
+   ],
+   "source": "montage:getting-dressed",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-sardine-earrings-gold",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Sardine Earrings Gold",
+   "details": null,
+   "brand": "Etsy",
+   "retailer": "Etsy",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202648",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202648",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-79172608-1786728795210-il_794xN.8227083058_dpmm.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-petite-helena-wrap-band-ring-sterling-silver-wit",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Petite Helena Wrap Band Ring",
+   "details": "Sterling Silver with 18K Yellow Gold and Diamonds, 4mm",
+   "brand": "David Yurman",
+   "retailer": "David Yurman",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202667",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202667",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61217088-1780010671520-R16393DS8ADI.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-petite-buckle-ring-sterling-silver-with-18k-yell",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Petite Buckle Ring",
+   "details": "Sterling Silver with 18K Yellow Gold, 2mm",
+   "brand": "David Yurman",
+   "retailer": "David Yurman",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202671",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202671",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61217008-1780010646738-R16517-S8.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-petite-x-center-station-bracelet-sterling-silver",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Petite X Center Station Bracelet",
+   "details": "Sterling Silver with 18K Yellow Gold, 5.2mm",
+   "brand": "David Yurman",
+   "retailer": "David Yurman",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202674",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202674",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216897-1780010605833-B16890-S8.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-renaissance-ring-sterling-silver-with-14k-yellow",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Renaissance Ring",
+   "details": "Sterling Silver with 14K Yellow Gold, Pearls and Diamonds, 2.3mm",
+   "brand": "David Yurman",
+   "retailer": "David Yurman",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202678",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202678",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216960-1780010632872-R14434DS4DKWDI.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-classic-cable-station-bracelet-sterling-silver-w",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Classic Cable Station Bracelet",
+   "details": "Sterling Silver with Diamonds, 4mm",
+   "brand": "David Yurman",
+   "retailer": "David Yurman",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202682",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202682",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216807-1780010562260-B14761DSSADI.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-classic-cable-bracelet-sterling-silver-with-18k-",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Classic Cable Bracelet",
+   "details": "Sterling Silver with 18K Yellow Gold and Pearls, 4mm",
+   "brand": "David Yurman",
+   "retailer": "David Yurman",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202685",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202685",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216612-1780010482557-B14711-S8BPE.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-buckle-classic-cable-bracelet-sterling-silver-wi",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Buckle Classic Cable Bracelet",
+   "details": "Sterling Silver with 18K Yellow Gold, 5mm",
+   "brand": "David Yurman",
+   "retailer": "David Yurman",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202688",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202688",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-61216677-1780010510370-B09308-S8.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-the-mariner-drop-huggie",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "The Mariner Drop Huggie",
+   "details": null,
+   "brand": "Bracha",
+   "retailer": "Bracha",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202694",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202694",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-70336564-1783619591437-bracha-the-mariner-drop-huggie-1232378606.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-exuma-shell-necklace",
+   "slot": null,
+   "category": "Jewelry",
+   "name": "Exuma Shell Necklace",
+   "details": null,
+   "brand": "Logan Tay",
+   "retailer": "Logan Tay",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202696",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202696",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-79121529-1786716101811-3000x3000GridForShopify_1_fa91d9ca-f508-4a3d-9fac-d5844c4883cd.png",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-asos-design-finsbury-toe-post-sandals-with-ankle",
+   "slot": null,
+   "category": "Shoes",
+   "name": "ASOS DESIGN Finsbury toe post sandals with ankle strap in taupe",
+   "details": null,
+   "brand": "ASOS",
+   "retailer": "ASOS",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202700",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202700",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://images.asos-media.com/products/asos-design-finsbury-toe-post-sandals-with-ankle-strap-in-taupe/209762788-1-taupe?$n_1920w$&wid=1926&fit=constrain",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-my-little-micro-mini-skort",
+   "slot": null,
+   "category": "Bottoms",
+   "name": "My Little Micro Mini Skort",
+   "details": null,
+   "brand": "Free People",
+   "retailer": "Free People",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202703",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202703",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-79121044-1786715939179-",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "sm-aug14-textured-cape-top",
+   "slot": null,
+   "category": "Tops",
+   "name": "Textured Cape Top",
+   "details": null,
+   "brand": "Zara",
+   "retailer": "Zara",
+   "price": null,
+   "url": "https://go.shopmy.us/p-79202707",
+   "affiliate": {
+    "url": "https://go.shopmy.us/p-79202707",
+    "network": "shopmy",
+    "collection": "Post on August 14th"
+   },
+   "commentary": "",
+   "image": "https://static.shopmy.us/pins/zoom-79120577-1786715800443-05067283250-p.jpg",
+   "cutout": null,
+   "tags": [
+    "get-the-look"
+   ],
+   "source": "shopmy:collection/7009546",
+   "imageFit": "cover"
+  },
+  {
+   "id": "look02-shashi-cowgirl-earrings",
+   "slot": "earrings",
+   "category": "Jewelry",
+   "name": "Cowgirl Earrings, Brown/Turquoise",
+   "brand": "SHASHI",
+   "price": 136,
+   "url": "https://www.shopbop.com/cowgirl-earring-shashi/vp/v=1/1566493519.htm",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look02-shashi-cowgirl-earrings.png",
+   "cutout": {
+    "src": "assets/cutouts/look02-shashi-cowgirl-earrings.png",
+    "placement": {
+     "x": 31.4,
+     "y": 17.6,
+     "w": 23.5
+    },
+    "edge": "none"
+   },
+   "tags": [
+    "brown",
+    "turquoise",
+    "western",
+    "look-02"
+   ],
+   "retailer": "Shopbop"
+  },
+  {
+   "id": "look02-reformation-valentina-mini-beaded-bag",
+   "slot": "bag",
+   "category": "Bags",
+   "name": "Valentina Mini Beaded Bag, Moss Garden",
+   "brand": "Reformation",
+   "price": 268,
+   "url": "https://www.thereformation.com/products/valentina-mini-beaded-bag/1318702MGB.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look02-reformation-valentina-mini-beaded-bag.png",
+   "cutout": {
+    "src": "assets/cutouts/look02-reformation-valentina-mini-beaded-bag.png",
+    "placement": {
+     "x": 20.6,
+     "y": 36.0,
+     "w": 28.0
+    }
+   },
+   "tags": [
+    "green",
+    "beaded",
+    "fringe",
+    "look-02"
+   ],
+   "_note": "Out of stock at Reformation on 2026-12-04 (waitlist only)."
+  },
+  {
+   "id": "look02-gap-sherpa-flight-jacket",
+   "slot": "outerwear",
+   "category": "Outerwear",
+   "name": "Sherpa & Vegan Leather Flight Jacket, Brown",
+   "brand": "Gap",
+   "price": 228,
+   "url": "https://www.gap.com/browse/product.do?pid=1184881002",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look02-gap-sherpa-flight-jacket.png",
+   "cutout": {
+    "src": "assets/cutouts/look02-gap-sherpa-flight-jacket.png",
+    "placement": {
+     "x": 67.4,
+     "y": 17.4,
+     "w": 51.0
+    }
+   },
+   "tags": [
+    "brown",
+    "sherpa",
+    "jacket",
+    "look-02"
+   ],
+   "_note": "Out of stock at Gap on 2026-12-04. Full price $228 (was on sale for $200)."
+  },
+  {
+   "id": "look02-inc-skylar-fold-over-boots",
+   "slot": "shoes",
+   "category": "Shoes",
+   "name": "Skylar Fold Over Cuffed Dress Boots, Black Smooth",
+   "brand": "I.N.C. International Concepts",
+   "price": 129.9,
+   "url": "https://www.macys.com/shop/product/i.n.c.-international-concepts-womens-skylar-fold-over-cuffed-dress-boots-created-for-macys-regular-wide-calf?ID=19857445&swatchColor=Black%20Smooth",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look02-inc-skylar-fold-over-boots.png",
+   "cutout": {
+    "src": "assets/cutouts/look02-inc-skylar-fold-over-boots.png",
+    "placement": {
+     "x": 35.1,
+     "y": 69.9,
+     "w": 20.1
+    }
+   },
+   "tags": [
+    "black",
+    "boots",
+    "knee-high",
+    "look-02"
+   ],
+   "retailer": "Macy's",
+   "_note": "Full price $129.90; on sale at Macy's on 2026-12-04."
+  },
+  {
+   "id": "look02-reformation-haley-kate-top",
+   "slot": "top",
+   "category": "Tops",
+   "name": "Haley-Kate Top, Ivory",
+   "brand": "Reformation",
+   "price": 188,
+   "url": "https://www.thereformation.com/products/haley-kate-top/1319905.html",
+   "affiliate": null,
+   "commentary": "",
+   "details": "Short-sleeved top with a collared neckline and button front.",
+   "image": "assets/cutouts/look02-reformation-haley-kate-top.png",
+   "cutout": {
+    "src": "assets/cutouts/look02-reformation-haley-kate-top.png",
+    "placement": {
+     "x": 33.5,
+     "y": 29.0,
+     "w": 30.5
+    }
+   },
+   "tags": [
+    "ivory",
+    "collar",
+    "look-02"
+   ]
+  },
+  {
+   "id": "look03-macrae-maggie-crystal-drop-earrings",
+   "slot": "earrings",
+   "category": "Jewelry",
+   "name": "Maggie Crystal Drop Earrings, Ice Queen",
+   "brand": "MacRae & Co.",
+   "price": 32.97,
+   "url": "https://www.nordstromrack.com/s/macrae-and-co-maggie-crystal-drop-earrings/8833616",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look03-macrae-maggie-crystal-drop-earrings.png",
+   "cutout": {
+    "src": "assets/cutouts/look03-macrae-maggie-crystal-drop-earrings.png",
+    "placement": {
+     "x": 48.3,
+     "y": 16.2,
+     "w": 19.9
+    },
+    "edge": "none"
+   },
+   "tags": [
+    "pink",
+    "crystal",
+    "statement",
+    "look-03"
+   ],
+   "retailer": "Nordstrom Rack",
+   "_note": "Rack price $32.97 on 2026-12-04 (comparable value $45). Only a few left."
+  },
+  {
+   "id": "look03-farm-rio-beaded-macrame-bucket-bag",
+   "slot": "bag",
+   "category": "Bags",
+   "name": "Beaded Macramé Bucket Bag, New Walnut Storm",
+   "brand": "FARM Rio",
+   "price": 448,
+   "url": "https://www.nordstrom.com/s/beaded-macrame-bucket-bag/9166638",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look03-farm-rio-beaded-macrame-bucket-bag.png",
+   "cutout": {
+    "src": "assets/cutouts/look03-farm-rio-beaded-macrame-bucket-bag.png",
+    "placement": {
+     "x": 37.8,
+     "y": 22.0,
+     "w": 13.0
+    }
+   },
+   "tags": [
+    "beaded",
+    "bucket",
+    "brown",
+    "look-03"
+   ],
+   "retailer": "Nordstrom",
+   "_note": "Full price $448; 30% off ($313.59) at Nordstrom on 2026-12-04."
+  },
+  {
+   "id": "look03-reformation-wyler-heeled-mule",
+   "slot": "shoes",
+   "category": "Shoes",
+   "name": "Wyler Heeled Mule, Citrine Jacquard",
+   "brand": "Reformation",
+   "price": 298,
+   "url": "https://www.thereformation.com/products/wyler-heeled-mule/1321049CIJ.html",
+   "affiliate": null,
+   "commentary": "",
+   "image": "assets/cutouts/look03-reformation-wyler-heeled-mule.png",
+   "cutout": {
+    "src": "assets/cutouts/look03-reformation-wyler-heeled-mule.png",
+    "placement": {
+     "x": 60.5,
+     "y": 69.2,
+     "w": 21.1
+    }
+   },
+   "tags": [
+    "mustard",
+    "jacquard",
+    "mule",
+    "look-03"
+   ],
+   "_note": "Some sizes in stock, most on pre-order (Jan/Feb 2027) on 2026-12-04."
+  },
+  {
+   "id": "look03-la-doublej-la-scala-top",
+   "slot": "top",
+   "category": "Tops",
+   "name": "La Scala Top (With Feathers), Margarita",
+   "brand": "La DoubleJ",
+   "price": 850,
+   "url": "https://www.ladoublej.com/en-us/ready-to-wear/our-categories/shirts-and-tops/la-scala-top-with-feathers-TOP0013JAC039MGT0001.html",
+   "affiliate": null,
+   "commentary": "",
+   "details": "Sleeveless jacquard top with ostrich feathers on the hem.",
+   "image": "assets/cutouts/look03-la-doublej-la-scala-top.png",
+   "cutout": {
+    "src": "assets/cutouts/look03-la-doublej-la-scala-top.png",
+    "placement": {
+     "x": 49.7,
+     "y": 22.5,
+     "w": 33.7
+    }
+   },
+   "tags": [
+    "pink",
+    "green",
+    "jacquard",
+    "feathers",
+    "look-03"
+   ]
+  },
+  {
+   "id": "look03-baum-und-pferdgarten-napolen-pants",
+   "slot": "bottom",
+   "category": "Bottoms",
+   "name": "Napolen Faux Leather Pants",
+   "brand": "Baum und Pferdgarten",
+   "price": null,
+   "url": "https://www.anthropologie.com/shop/baum-und-pferdgarten-napolen-faux-leather-pants",
+   "retailer": "Anthropologie",
+   "affiliate": null,
+   "commentary": "",
+   "_note": "PLACEHOLDER price: Anthropologie's bot check blocked reading it on 2026-12-04.",
+   "image": "assets/cutouts/look03-baum-und-pferdgarten-napolen-pants.png",
+   "cutout": {
+    "src": "assets/cutouts/look03-baum-und-pferdgarten-napolen-pants.png",
+    "placement": {
+     "x": 50.0,
+     "y": 50.5,
+     "w": 25.7
+    }
+   },
+   "tags": [
+    "brown",
+    "faux leather",
+    "look-03"
+   ]
+  }
+ ]
+}

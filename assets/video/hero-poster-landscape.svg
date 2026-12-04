@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+<radialGradient id="g" cx="0.3" cy="0.25" r="0.9"><stop offset="0" stop-color="#8a5a3a"/><stop offset="0.45" stop-color="#3b3430"/><stop offset="1" stop-color="#17181b"/></radialGradient>
+</defs>
+<rect width="1920" height="1080" fill="url(#g)"/>
+<text x="960.0" y="540.0" font-family="Courier New, monospace" font-size="30" text-anchor="middle" fill="#ffffff" opacity=".35">HERO VIDEO · 1920 × 1080 · placeholder</text>
+</svg>

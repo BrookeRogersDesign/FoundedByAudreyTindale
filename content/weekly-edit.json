@@ -1,0 +1,144 @@
+{
+ "_doc": "Curated by Audrey: her evolving directory of finds. Add, remove or reorder 'items' any time. Each item: 'product' (id in products.json), optional 'note' (Audrey's own words, shown in typewriter), optional 'kind' (discovery | emerging | vintage | wishlist | recommended) shown as a small label, optional 'section' to force a filter (e.g. 'unexpected'). Filters group product categories; anything unmatched lands in The Unexpected. 'featured' lists gallery ids (galleries.json) shown as Featured Edits, so seasonal collections can rotate through the year. Past versions can go in 'archive'.",
+ "current": {
+  "issue": "No. 02",
+  "updated": "2026-12-07",
+  "week": "2026-12-07",
+  "title": "Curated by Audrey",
+  "intro": "An ever-evolving collection of pieces I've discovered, brands I'm loving, and finds too good to keep to myself.",
+  "filters": [
+   {
+    "id": "clothing",
+    "label": "Clothing",
+    "categories": [
+     "Dresses",
+     "Tops",
+     "Sweaters",
+     "Jeans",
+     "Sleepwear",
+     "Outerwear",
+     "Bottoms",
+     "Knitwear"
+    ]
+   },
+   {
+    "id": "shoes",
+    "label": "Shoes",
+    "categories": [
+     "Shoes"
+    ]
+   },
+   {
+    "id": "bags",
+    "label": "Bags",
+    "categories": [
+     "Bags"
+    ]
+   },
+   {
+    "id": "jewelry",
+    "label": "Jewelry",
+    "categories": [
+     "Jewelry",
+     "Necklaces",
+     "Rings",
+     "Bracelets",
+     "Earrings"
+    ]
+   },
+   {
+    "id": "accessories",
+    "label": "Accessories",
+    "categories": [
+     "Belts",
+     "Scarves & Wraps",
+     "Hats",
+     "Sunglasses",
+     "Hair"
+    ]
+   },
+   {
+    "id": "unexpected",
+    "label": "The Unexpected",
+    "categories": []
+   }
+  ],
+  "featured": [
+   "latest",
+   "spring-dresses",
+   "spring-bags",
+   "spring-jewelry"
+  ],
+  "items": [
+   {
+    "product": "sm-bags-kenzie-woven-raffia-top-handle-bag"
+   },
+   {
+    "product": "sm-dresses-zebra-shift-mini-dress-in-olive"
+   },
+   {
+    "product": "sm-jewelry-teagan-threaded-pearl-earrings-gold-pearl"
+   },
+   {
+    "product": "sm-shoes-blayze-sandals-red-leather"
+   },
+   {
+    "product": "sm-latest-anine-bing-x-tecovas-plaque-buckle-belt"
+   },
+   {
+    "product": "sm-tops-ruffle-trim-top-in-gramercy-linen-blend"
+   },
+   {
+    "product": "sm-bags-zozina-shoulder-bag-in-ibiza-turquoise"
+   },
+   {
+    "product": "sm-latest-manhattan-32-bootcut-jeans"
+   },
+   {
+    "product": "sm-shoes-brevel-vinyl-heels-tortoise-jelly"
+   },
+   {
+    "product": "sm-latest-hair-scarf-and-barrette"
+   },
+   {
+    "product": "sm-dresses-pleated-lace-dress-zw-collection"
+   },
+   {
+    "product": "sm-jewelry-joan-semi-precious-necklace-red-jasper"
+   },
+   {
+    "product": "sm-bags-the-tokyo-shopper-olive"
+   },
+   {
+    "product": "sm-latest-cashsoft-oversized-v-neck-sweater"
+   },
+   {
+    "product": "sm-pjs-spicy-dan-pj-set-in-pepper",
+    "section": "unexpected"
+   }
+  ]
+ },
+ "archive": [
+  {
+   "issue": "No. 01",
+   "week": "2026-12-01",
+   "title": "The Weekly Edit",
+   "intro": "Placeholder intro. A few things Audrey found this week: one splurge, one secret, one brand you haven't heard of yet.",
+   "items": [
+    {
+     "product": "edit-silver-hoops"
+    },
+    {
+     "product": "edit-ribbed-tights"
+    },
+    {
+     "product": "edit-leather-gloves",
+     "note": "Opera length, obviously."
+    },
+    {
+     "product": "edit-pearl-clip"
+    }
+   ]
+  }
+ ]
+}

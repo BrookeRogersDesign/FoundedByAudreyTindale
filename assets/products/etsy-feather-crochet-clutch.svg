@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><!-- PLACEHOLDER: swap for the Etsy listing photo (Etsy blocks automated downloads). -->
+<rect width="400" height="500" fill="#e8e8e6"/>
+<g stroke="#6f8a2e" stroke-width="5" stroke-linecap="round" fill="none">
+<path d="M120 300 q-40 -60 -20 -120 M150 290 q-20 -80 10 -140 M190 285 q0 -90 30 -150 M230 288 q20 -80 60 -120 M265 298 q40 -50 70 -70 M110 320 q-60 -20 -80 -60 M290 320 q60 -10 80 -50"/>
+</g>
+<rect x="100" y="290" width="200" height="110" rx="40" fill="#7f9b38"/>
+<path d="M110 330 h180 M110 360 h180" stroke="#5d7424" stroke-width="3" stroke-dasharray="6 6"/>
+</svg>

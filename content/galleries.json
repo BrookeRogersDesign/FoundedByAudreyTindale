@@ -1,0 +1,477 @@
+{
+  "_doc": "Editorial shopping galleries (gallery.html?g=<id>). Each item points at a product id in products.json; 'note' overrides the product commentary inside this gallery. Images: flat-lay product photos, portrait 3:4, on a pale grey ground, are what this layout is designed for. 'cover' is used on the gallery index.",
+  "galleries": [
+    {
+      "id": "spring-dresses",
+      "title": "Spring Dresses",
+      "intro": null,
+      "cover": null,
+      "source": "https://shopmy.us/shop/collections/4590791",
+      "items": [
+        {
+          "product": "sm-dresses-zebra-shift-mini-dress-in-olive"
+        },
+        {
+          "product": "sm-dresses-aravine-dress-in-buttercream"
+        },
+        {
+          "product": "sm-dresses-topshop-poplin-ruched-neck-maxi-sundress-in-choc"
+        },
+        {
+          "product": "sm-dresses-long-textured-pleated-striped-dress"
+        },
+        {
+          "product": "sm-dresses-pleated-lace-dress-zw-collection"
+        },
+        {
+          "product": "sm-dresses-short-zebra-print-dress"
+        },
+        {
+          "product": "sm-dresses-asos-design-poplin-ruched-scoop-neck-midaxi-sund"
+        },
+        {
+          "product": "sm-dresses-cala-de-la-cruz-rhoda-linen-mini-dress"
+        },
+        {
+          "product": "sm-dresses-endless-rose-strapless-bubble-hem-mini-dress"
+        },
+        {
+          "product": "sm-dresses-emmy-short-sleeve-swing-mini-dress-by-maeve"
+        },
+        {
+          "product": "sm-dresses-maeve-poplin-bubble-mini-dress"
+        },
+        {
+          "product": "sm-dresses-tilly-mini-dress"
+        },
+        {
+          "product": "sm-dresses-scorching-hot-mini-dress"
+        },
+        {
+          "product": "sm-dresses-striped-knit-mini-dress"
+        },
+        {
+          "product": "sm-dresses-peplum-volume-dress"
+        },
+        {
+          "product": "sm-dresses-belted-striped-halter-dress"
+        },
+        {
+          "product": "sm-dresses-embroidered-textured-midi-dress"
+        },
+        {
+          "product": "sm-dresses-love-letters-mini-dress"
+        },
+        {
+          "product": "sm-dresses-arianne-elmy-good-luck-dress"
+        },
+        {
+          "product": "sm-dresses-sabeen-tube-midi-dress"
+        },
+        {
+          "product": "sm-dresses-to-the-moon-maxi-dress"
+        },
+        {
+          "product": "sm-dresses-breezy-linen-mini-dress"
+        },
+        {
+          "product": "sm-dresses-essential-extreme-tee-mini-dress"
+        },
+        {
+          "product": "sm-dresses-ruffle-trim-scoopneck-eyelet-mini-dress"
+        },
+        {
+          "product": "sm-dresses-mackenzie-dress-in-hampton"
+        },
+        {
+          "product": "sm-dresses-cece-dress-in-solei"
+        },
+        {
+          "product": "sm-dresses-siempre-square-neck-scarf-maxi-dress"
+        }
+      ]
+    },
+    {
+      "id": "spring-tops",
+      "title": "Spring Tops",
+      "intro": null,
+      "cover": null,
+      "source": "https://shopmy.us/shop/collections/4538636",
+      "items": [
+        {
+          "product": "sm-tops-ruffle-trim-top-in-gramercy-linen-blend"
+        },
+        {
+          "product": "sm-tops-bell-sleeve-button-up-shirt-in-bandana-print"
+        },
+        {
+          "product": "sm-tops-balloon-poplin-shirt"
+        },
+        {
+          "product": "sm-tops-zw-collection-plaid-linen-shirt"
+        },
+        {
+          "product": "sm-tops-balloon-sleeve-lace-trim-shirt"
+        },
+        {
+          "product": "sm-tops-asymmetric-structure-top"
+        },
+        {
+          "product": "sm-tops-satin-tie-top"
+        },
+        {
+          "product": "sm-tops-slim-satin-short-sleeve-blouse"
+        },
+        {
+          "product": "sm-tops-button-through-lace-trim-tank"
+        },
+        {
+          "product": "sm-tops-a-f-bella-2-in-1-reversible-tie-front-cami"
+        },
+        {
+          "product": "sm-tops-pilcro-double-layer-tank-top"
+        },
+        {
+          "product": "sm-tops-embroidered-plaid-bow-top-set"
+        },
+        {
+          "product": "sm-tops-asos-design-corset-waist-tee-in-chocolate-and-pi"
+        },
+        {
+          "product": "sm-tops-topshop-draped-high-neck-top-with-tie-back-in-bl"
+        },
+        {
+          "product": "sm-tops-asos-design-tie-waisted-detail-short-sleeve-top-"
+        },
+        {
+          "product": "sm-tops-asos-design-shirred-angel-sleeve-top-in-buttermi"
+        },
+        {
+          "product": "sm-tops-miller-top-choc-pinstripe"
+        },
+        {
+          "product": "sm-tops-maeve-shirred-corset-top"
+        },
+        {
+          "product": "sm-tops-organic-cotton-poplin-big-shirt"
+        },
+        {
+          "product": "sm-tops-lace-voile-peplum-crop-top"
+        },
+        {
+          "product": "sm-tops-lace-trim-peplum-top"
+        },
+        {
+          "product": "sm-tops-riley-off-the-shoulder-knit-top"
+        },
+        {
+          "product": "sm-tops-we-the-free-have-a-nice-day-top"
+        },
+        {
+          "product": "sm-tops-true-romance-tank"
+        },
+        {
+          "product": "sm-tops-harper-top"
+        },
+        {
+          "product": "sm-tops-simonmiller-knit-striped-short-sleeve-top"
+        },
+        {
+          "product": "sm-tops-esthe-twisted-asymmetrical-one-shoulder-tee"
+        },
+        {
+          "product": "sm-tops-by-anthropologie-sleeveless-high-neck-lace-inset"
+        },
+        {
+          "product": "sm-tops-by-anthropologie-printed-scarf-poncho"
+        },
+        {
+          "product": "sm-tops-clara-scarf-neck-printed-v-neck-cami-by-maeve"
+        },
+        {
+          "product": "sm-tops-peter-pan-collar-blouse"
+        },
+        {
+          "product": "sm-tops-the-blaire-top"
+        },
+        {
+          "product": "sm-tops-embroidered-pintuck-high-neck-top"
+        },
+        {
+          "product": "sm-tops-iris-embroidered-sweatshirt"
+        },
+        {
+          "product": "sm-tops-asos-design-floaty-mesh-flutter-sleeve-top-with-"
+        }
+      ]
+    },
+    {
+      "id": "spring-shoes",
+      "title": "Spring Shoes",
+      "intro": null,
+      "cover": null,
+      "source": "https://shopmy.us/shop/collections/4575310",
+      "items": [
+        {
+          "product": "sm-shoes-asics-gel-cumulus-16-sneaker"
+        },
+        {
+          "product": "sm-shoes-new-balance-1906r-sneaker"
+        },
+        {
+          "product": "sm-shoes-geni-flats-navy-mesh"
+        },
+        {
+          "product": "sm-shoes-blayze-sandals-red-leather"
+        },
+        {
+          "product": "sm-shoes-brevel-vinyl-heels-dk-brown-jelly"
+        },
+        {
+          "product": "sm-shoes-brevel-vinyl-heels-tortoise-jelly"
+        },
+        {
+          "product": "sm-shoes-juny-sandals-black-leather"
+        },
+        {
+          "product": "sm-shoes-kika"
+        },
+        {
+          "product": "sm-shoes-havaianas-slim-square-flip-flops"
+        },
+        {
+          "product": "sm-shoes-jelly-mules-for-women"
+        },
+        {
+          "product": "sm-shoes-asics-gel-kayano-20-sneakers"
+        },
+        {
+          "product": "sm-shoes-matisse-exclusive-terry-platform-heeled-sandals"
+        },
+        {
+          "product": "sm-shoes-intentionally-blank-buckle-mules"
+        },
+        {
+          "product": "sm-shoes-braided-ballet-flats"
+        },
+        {
+          "product": "sm-shoes-bibi-lou-netted-jelly-mules"
+        },
+        {
+          "product": "sm-shoes-adidas-adistar-control-5-sneaker"
+        },
+        {
+          "product": "sm-shoes-kitten-heeled-strappy-sandals-with-plastic-beads"
+        },
+        {
+          "product": "sm-shoes-jeffrey-campbell-islara-kitten-heel-slide-sandal"
+        }
+      ]
+    },
+    {
+      "id": "spring-bags",
+      "title": "Spring Bags",
+      "intro": null,
+      "cover": null,
+      "source": "https://shopmy.us/shop/collections/4575298",
+      "items": [
+        {
+          "product": "sm-bags-polo-play-striped-canvas-messenger-bag"
+        },
+        {
+          "product": "sm-bags-zozina-shoulder-bag-in-ibiza-turquoise"
+        },
+        {
+          "product": "sm-bags-alora-bag-in-you-re-an-animal"
+        },
+        {
+          "product": "sm-bags-kenzie-woven-raffia-top-handle-bag"
+        },
+        {
+          "product": "sm-bags-the-tokyo-shopper-olive"
+        },
+        {
+          "product": "sm-bags-selene-handbag-zebra-mesh"
+        },
+        {
+          "product": "sm-bags-topshop-gracie-grab-bag-in-chartreuse"
+        },
+        {
+          "product": "sm-bags-topshop-gordan-clutch-with-handle-in-burnt-orang"
+        },
+        {
+          "product": "sm-bags-topshop-gordan-clutch-with-handle-in-blue"
+        },
+        {
+          "product": "sm-bags-handmade-seashell-beaded-silk-shoulder-bag-purse"
+        },
+        {
+          "product": "sm-bags-farm-rio-slouchy-scarf-bag"
+        },
+        {
+          "product": "sm-bags-domino-organic-cotton-tobacco-diamond"
+        },
+        {
+          "product": "sm-bags-small-stash-bag"
+        },
+        {
+          "product": "sm-bags-the-signature-woven-shoulder-bag"
+        },
+        {
+          "product": "sm-bags-beaded-handbag"
+        },
+        {
+          "product": "sm-bags-fish-bag-in-natural"
+        },
+        {
+          "product": "sm-bags-rainbow-crochet-tote-bag"
+        },
+        {
+          "product": "sm-bags-fish-shaped-crossbody-bag"
+        },
+        {
+          "product": "sm-bags-jelly-handbag"
+        }
+      ]
+    },
+    {
+      "id": "spring-jewelry",
+      "title": "Spring Jewelry",
+      "intro": null,
+      "cover": null,
+      "source": "https://shopmy.us/shop/collections/4575316",
+      "items": [
+        {
+          "product": "sm-jewelry-vibrant-pastel-fish-necklace"
+        },
+        {
+          "product": "sm-jewelry-turquoise-and-red-jasper-necklace"
+        },
+        {
+          "product": "sm-jewelry-green-fish-gemstone-necklace"
+        },
+        {
+          "product": "sm-jewelry-teagan-threaded-pearl-earrings-gold-pearl"
+        },
+        {
+          "product": "sm-jewelry-fallon-14k-gold-semi-precious-earrings-turquoise"
+        },
+        {
+          "product": "sm-jewelry-joan-semi-precious-necklace-red-jasper"
+        },
+        {
+          "product": "sm-jewelry-oc-baroque-pearl-collar"
+        },
+        {
+          "product": "sm-jewelry-navy-pearl-anklet"
+        },
+        {
+          "product": "sm-jewelry-abby-pearl-cuff-earring"
+        },
+        {
+          "product": "sm-jewelry-maddy-bezel-earrings"
+        }
+      ]
+    },
+    {
+      "id": "spring-pjs",
+      "title": "Spring PJs",
+      "intro": null,
+      "cover": null,
+      "source": "https://shopmy.us/shop/collections/4584505",
+      "items": [
+        {
+          "product": "sm-pjs-spicy-dan-pj-set-in-pepper"
+        },
+        {
+          "product": "sm-pjs-suzie-pj-set-in-bizzy-bees"
+        },
+        {
+          "product": "sm-pjs-baby-jean-tee-in-rainbow-dream"
+        },
+        {
+          "product": "sm-pjs-suzie-pj-set-in-juicy-tomatoes"
+        }
+      ]
+    },
+    {
+      "id": "latest",
+      "title": "The Latest",
+      "intro": null,
+      "cover": null,
+      "source": "https://shopmy.us/shop/audreytindale?tab=latest",
+      "items": [
+        {
+          "product": "sm-latest-mini-maison-belt-in-taurillon-leather-pre-owned"
+        },
+        {
+          "product": "sm-latest-hair-scarf-and-barrette"
+        },
+        {
+          "product": "sm-latest-fringed-satin-scarf"
+        },
+        {
+          "product": "sm-latest-leather-rodeo-buckle-belt"
+        },
+        {
+          "product": "sm-latest-anine-bing-x-tecovas-plaque-buckle-belt"
+        },
+        {
+          "product": "sm-latest-cashsoft-oversized-v-neck-sweater"
+        },
+        {
+          "product": "sm-latest-manhattan-32-bootcut-jeans"
+        }
+      ]
+    },
+    {
+      "id": "everyday-jewelry",
+      "title": "Everyday Finds",
+      "intro": "The pieces Audrey actually wears every day.",
+      "cover": null,
+      "published": "2026-12-03",
+      "source": "https://shopmy.us/collections/5529771",
+      "items": [
+        {
+          "product": "shopmy-14k-gold-tiny-diamond-cross-necklace"
+        },
+        {
+          "product": "shopmy-petite-helena-wrap-band-ring"
+        },
+        {
+          "product": "shopmy-petite-buckle-ring"
+        },
+        {
+          "product": "shopmy-renaissance-ring"
+        },
+        {
+          "product": "shopmy-petite-x-center-station-bracelet"
+        },
+        {
+          "product": "shopmy-classic-cable-station-bracelet"
+        },
+        {
+          "product": "shopmy-buckle-classic-cable-bracelet"
+        },
+        {
+          "product": "shopmy-classic-cable-bracelet"
+        },
+        {
+          "product": "shopmy-the-mariner-drop-huggie"
+        },
+        {
+          "product": "shopmy-diana-bracelet-in-white"
+        },
+        {
+          "product": "shopmy-yellow-moval-moissanite-ring"
+        },
+        {
+          "product": "shopmy-heirloom-signet-in-cherry"
+        },
+        {
+          "product": "shopmy-10-ct-pear-cut-lab-grown-diamond-bangle-east-wes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "_doc": "Get the Look: an inspiration photo (film, TV, street style, a celeb) rebuilt with pieces you can buy. Each look has an image, an optional credit, and pieces. Each piece points at a product id from products.json (or has no product yet, which shows 'Link coming soon'). 'match' is 'exact' or 'similar'. 'spot' is where its numbered dot sits on the photo, as % from the left and top. 'note' is optional, in Audrey's voice: leave it empty rather than inventing one. The first look shows first; add more to get the look switcher. A look can be a photo ('image') or a 'flatlay': real product photos laid out like an outfit illustration on a coloured ground. For a flatlay, each piece's 'spot' also takes 'w' (tile width, % of the board) and 'r' (tilt in degrees); 'ratio' is the board shape. Pieces without a 'spot' are listed under 'Also in the look' as small thumbnails. 'video' links to the post the look came from. Get the Look is Audrey's own static posts (her 'hot topic' outfit photos), each with its ShopMy collection. Set \"hidden\": true to keep a look in the file but off the site. 'collection' is the look's ShopMy collection; the extra (dot-less) pieces fold into one 'Shop all N pieces' link to it.",
+  "eyebrow": "From the Style Archives",
+  "headline": "Get the Look",
+  "intro": "Some outfits are too good to leave on a Pinterest board. From iconic film moments to unforgettable street style, I've done the digging so you don't have to.",
+  "looks": [
+    {
+      "id": "audrey-aug-14",
+      "title": "August 14th",
+      "image": "assets/get-the-look/audrey-aug-14.jpg",
+      "ratio": "782 / 638",
+      "alt": "Audrey outside a bar at night in a brown pleated cape top, olive mini skort, turquoise shell necklace and a green slouchy bag, holding a glass of red wine.",
+      "credit": "",
+      "video": "https://www.tiktok.com/@audreytindale/video/7673970055360613662",
+      "_titleDoc": "PLACEHOLDER title from the ShopMy collection name ('Post on August 14th'); Audrey can rename it.",
+      "pieces": [
+        {
+          "label": "Shell necklace",
+          "product": "sm-aug14-exuma-shell-necklace",
+          "match": "exact",
+          "spot": {
+            "x": 64.8,
+            "y": 40
+          }
+        },
+        {
+          "label": "Drop huggies",
+          "product": "sm-aug14-the-mariner-drop-huggie",
+          "match": "exact",
+          "spot": {
+            "x": 64.8,
+            "y": 29.8
+          }
+        },
+        {
+          "label": "Green slouchy bag",
+          "product": "sm-bags-topshop-gracie-grab-bag-in-chartreuse",
+          "match": "similar",
+          "spot": {
+            "x": 72,
+            "y": 73.5
+          }
+        },
+        {
+          "label": "Pleated cape top",
+          "product": "sm-aug14-textured-cape-top",
+          "match": "exact",
+          "spot": {
+            "x": 47.8,
+            "y": 57.7
+          }
+        },
+        {
+          "label": "Micro mini skort",
+          "product": "sm-aug14-my-little-micro-mini-skort",
+          "match": "exact",
+          "spot": {
+            "x": 58.3,
+            "y": 80.4
+          }
+        },
+        {
+          "label": "Bracelet stack",
+          "product": "sm-aug14-petite-x-center-station-bracelet-sterling-silver",
+          "match": "exact",
+          "spot": {
+            "x": 39.2,
+            "y": 45.6
+          }
+        },
+        {
+          "label": "Sardine earrings",
+          "product": "sm-aug14-sardine-earrings-gold",
+          "match": "exact"
+        },
+        {
+          "label": "Cable station bracelet",
+          "product": "sm-aug14-classic-cable-station-bracelet-sterling-silver-w",
+          "match": "exact"
+        },
+        {
+          "label": "Classic cable bracelet",
+          "product": "sm-aug14-classic-cable-bracelet-sterling-silver-with-18k-",
+          "match": "exact"
+        },
+        {
+          "label": "Buckle cable bracelet",
+          "product": "sm-aug14-buckle-classic-cable-bracelet-sterling-silver-wi",
+          "match": "exact"
+        },
+        {
+          "label": "Helena wrap ring",
+          "product": "sm-aug14-petite-helena-wrap-band-ring-sterling-silver-wit",
+          "match": "exact"
+        },
+        {
+          "label": "Petite buckle ring",
+          "product": "sm-aug14-petite-buckle-ring-sterling-silver-with-18k-yell",
+          "match": "exact"
+        },
+        {
+          "label": "Renaissance ring",
+          "product": "sm-aug14-renaissance-ring-sterling-silver-with-14k-yellow",
+          "match": "exact"
+        },
+        {
+          "label": "Toe post sandals",
+          "product": "sm-aug14-asos-design-finsbury-toe-post-sandals-with-ankle",
+          "match": "exact"
+        }
+      ],
+      "collection": "https://shopmy.us/shop/collections/7009546"
+    },
+    {
+      "id": "nothing-to-wear",
+      "title": "Nothing to Wear",
+      "image": "",
+      "_imageDoc": "Removed: the still was from SET's Nothing to Wear film. Add a photo we have rights to before un-hiding this look.",
+      "alt": "A woman in a silk eye mask, white top and pale yellow shorts sits on her closet floor surrounded by clothes.",
+      "credit": "",
+      "_creditDoc": "PLACEHOLDER: add the film/show name and still credit before launch, or swap for a photo you have the rights to.",
+      "pieces": [
+        {
+          "label": "Silk eye mask",
+          "product": "",
+          "match": "similar",
+          "spot": {
+            "x": 52,
+            "y": 42
+          }
+        },
+        {
+          "label": "White fitted top",
+          "product": "sm-tops-asos-design-tie-waisted-detail-short-sleeve-top-",
+          "match": "similar",
+          "spot": {
+            "x": 49,
+            "y": 62
+          }
+        },
+        {
+          "label": "Butter-yellow shorts",
+          "product": "sm-pjs-suzie-pj-set-in-bizzy-bees",
+          "match": "similar",
+          "spot": {
+            "x": 58,
+            "y": 73
+          }
+        },
+        {
+          "label": "Crochet net bag",
+          "product": "sm-bags-rainbow-crochet-tote-bag",
+          "match": "similar",
+          "spot": {
+            "x": 31,
+            "y": 61
+          }
+        },
+        {
+          "label": "Printed scarf",
+          "product": "sm-latest-fringed-satin-scarf",
+          "match": "similar",
+          "spot": {
+            "x": 28,
+            "y": 79
+          }
+        }
+      ],
+      "hidden": true
+    },
+    {
+      "id": "sunday-stripes",
+      "title": "Sunday Stripes",
+      "layout": "flatlay",
+      "ratio": "4 / 5",
+      "background": "#f4ebdd",
+      "alt": "A flat-lay of a striped knit tee, woven shoulder bag, bootcut jeans, pearl collar, crystal earrings and buckle mules.",
+      "credit": "",
+      "_creditDoc": "Layout inspired by an illustrated outfit Brooke shared; credit the illustrator here if you reference it publicly.",
+      "pieces": [
+        {
+          "label": "Striped knit tee",
+          "product": "sm-tops-simonmiller-knit-striped-short-sleeve-top",
+          "match": "similar",
+          "spot": {
+            "x": 27,
+            "y": 23,
+            "w": 38,
+            "r": -3
+          }
+        },
+        {
+          "label": "Woven shoulder bag",
+          "product": "sm-bags-the-signature-woven-shoulder-bag",
+          "match": "similar",
+          "spot": {
+            "x": 73,
+            "y": 17,
+            "w": 32,
+            "r": 4
+          }
+        },
+        {
+          "label": "Bootcut jeans",
+          "product": "sm-latest-manhattan-32-bootcut-jeans",
+          "match": "similar",
+          "spot": {
+            "x": 70,
+            "y": 63,
+            "w": 40,
+            "r": 2
+          }
+        },
+        {
+          "label": "Pearl collar",
+          "product": "sm-jewelry-oc-baroque-pearl-collar",
+          "match": "similar",
+          "spot": {
+            "x": 21,
+            "y": 55,
+            "w": 26,
+            "r": -5
+          }
+        },
+        {
+          "label": "Statement earrings",
+          "product": "sm-jewelry-maddy-bezel-earrings",
+          "match": "similar",
+          "spot": {
+            "x": 43,
+            "y": 49,
+            "w": 16,
+            "r": 6
+          }
+        },
+        {
+          "label": "Buckle mules",
+          "product": "sm-shoes-intentionally-blank-buckle-mules",
+          "match": "similar",
+          "spot": {
+            "x": 27,
+            "y": 83,
+            "w": 34,
+            "r": -2
+          }
+        }
+      ],
+      "hidden": true
+    }
+  ]
+}

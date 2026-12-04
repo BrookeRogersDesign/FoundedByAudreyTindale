@@ -1,0 +1,110 @@
+/* ==========================================================================
+   Editorial shopping gallery
+   Three-column grid of flat-lay photos on pale grey, "PIECE 01" captions.
+   ========================================================================== */
+.gallery {
+  max-width: var(--max); margin: 0 auto;
+  padding: calc(5rem + var(--s-7)) var(--gutter) var(--s-9);
+}
+
+/* Header */
+.gallery__head { display: grid; gap: var(--s-4); margin-bottom: var(--s-8); }
+.gallery__title {
+  font-weight: var(--w-display); font-size: var(--t-display); line-height: 0.9; letter-spacing: -0.045em;
+}
+.gallery__intro { max-width: 40ch; font-size: var(--t-lg); color: var(--c-ink-soft); }
+.gallery__switch { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin-top: var(--s-3); font-size: var(--t-sm); }
+.gallery__switch a { text-decoration: none; color: var(--c-ink-soft); padding-bottom: 2px; border-bottom: 1px solid transparent; }
+.gallery__switch a:hover { color: var(--c-ink); }
+.gallery__switch a[aria-current="page"] { color: var(--c-ink); border-color: var(--c-ink); }
+
+/* Grid */
+.gallery__grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 3rem) clamp(1rem, 2.4vw, 2.25rem);
+}
+@media (max-width: 900px) { .gallery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.tile { opacity: 1; }
+.tile:not(.is-in) { opacity: 0; transform: translateY(24px); }
+.tile.is-in { transition: opacity 700ms var(--ease-out) var(--d, 0ms), transform 700ms var(--ease-out) var(--d, 0ms); }
+
+.tile__btn {
+  all: unset; box-sizing: border-box; display: grid; gap: var(--s-3); width: 100%; cursor: pointer;
+}
+.tile__btn:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 4px; }
+.tile__media {
+  display: block; aspect-ratio: 3 / 4; overflow: hidden;
+  background: #e8e8e6; /* pale grey ground, like the flat-lay references */
+}
+.tile__media img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 900ms var(--ease-out);
+}
+.tile__btn:hover .tile__media img { transform: scale(1.035); }
+[data-fit="contain"] img { object-fit: contain; padding: 14%; }
+
+/* Caption: PIECE 01, with brand + name sliding up on hover */
+.tile__caption { position: relative; display: block; height: 1.2em; overflow: hidden; font-size: var(--t-xs); letter-spacing: 0.04em; text-transform: uppercase; }
+.tile__num, .tile__name { display: block; transition: transform 450ms var(--ease-out); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tile__name { position: absolute; inset: 0; transform: translateY(110%); text-transform: none; letter-spacing: 0; }
+.tile__btn:hover .tile__num, .tile__btn:focus-visible .tile__num { transform: translateY(-110%); }
+.tile__btn:hover .tile__name, .tile__btn:focus-visible .tile__name { transform: none; }
+@media (hover: none) {
+  .tile__caption { height: auto; overflow: visible; }
+  .tile__name { position: static; transform: none; margin-top: 2px; color: var(--c-ink-soft); }
+}
+
+/* ---------- Detail view ---------- */
+.piece {
+  width: min(1180px, 100vw - 2 * var(--gutter)); max-width: none; max-height: calc(100svh - 2 * var(--gutter));
+  padding: 0; border: 0; background: var(--c-bg); color: var(--c-ink);
+}
+.piece::backdrop { background: rgb(255 255 255 / 0.86); backdrop-filter: blur(6px); }
+.piece[open] { animation: piece-in 420ms var(--ease-out); }
+@keyframes piece-in { from { opacity: 0; transform: translateY(16px); } }
+.piece__inner {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: 1fr auto;
+  gap: 0 var(--s-7); min-height: min(80svh, 760px); padding: var(--s-5);
+  box-shadow: 0 0 0 1px var(--c-line);
+}
+.piece__media { grid-row: 1 / -1; background: #e8e8e6; aspect-ratio: 3 / 4; max-height: calc(100svh - 2 * var(--gutter) - 2 * var(--s-5)); justify-self: start; width: 100%; }
+.piece__media img { width: 100%; height: 100%; object-fit: cover; }
+.piece__info { align-self: end; display: grid; gap: var(--s-2); padding-bottom: var(--s-5); }
+.piece__num { font-size: var(--t-xs); letter-spacing: 0.04em; margin-bottom: var(--s-5); }
+.piece__brand { font-size: var(--t-xs); letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-ink-soft); }
+.piece__name { font-weight: var(--w-display); font-size: clamp(1.8rem, 3vw, 3rem); line-height: 1; letter-spacing: -0.035em; }
+.piece__details { font-size: var(--t-sm); color: var(--c-ink-soft); }
+.piece__price { font-size: var(--t-md); }
+.piece__note { font-size: var(--t-md); max-width: 36ch; margin-top: var(--s-3); }
+.piece__shop {
+  justify-self: start; margin-top: var(--s-5);
+  display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--s-6);
+  background: var(--c-ink); color: var(--c-bg); border-radius: 0; text-decoration: none; font-size: var(--t-sm);
+  transition: background var(--dur-fast), color var(--dur-fast), box-shadow var(--dur-fast);
+}
+.piece__shop:hover { background: var(--c-bg); color: var(--c-ink); box-shadow: inset 0 0 0 1px var(--c-ink); }
+.piece__disclosure { font-size: 0.7rem; color: var(--c-ink-soft); }
+.piece__nav { grid-column: 2; display: flex; gap: var(--s-2); }
+.piece__close {
+  position: absolute; top: var(--s-5); right: var(--s-5);
+  background: none; border: 0; font-size: var(--t-sm); text-decoration: underline; min-height: 44px; padding: 0 var(--s-2);
+}
+@media (max-width: 760px) {
+  .piece { width: 100vw; max-height: 100svh; height: 100svh; margin: 0; }
+  .piece__inner { grid-template-columns: 1fr; grid-template-rows: auto auto auto; min-height: 100%; padding: var(--s-4); gap: var(--s-4); overflow-y: auto; }
+  .piece__media { grid-row: auto; max-height: 58svh; width: auto; justify-self: center; }
+  .piece__info { padding: 0; }
+  .piece__num { margin-bottom: var(--s-2); }
+  .piece__nav { grid-column: 1; }
+  .piece__close { top: var(--s-2); right: var(--s-2); background: var(--c-bg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile:not(.is-in) { opacity: 1; transform: none; }
+  .tile__media img, .tile__num, .tile__name { transition: none; }
+  .piece[open] { animation: none; }
+}
+
+/* Retailer photos are shot on white: multiply lets the white sink into the
+   grey ground so every tile reads as one flat-lay set. */
+.tile__media img, .piece__media img { mix-blend-mode: multiply; }

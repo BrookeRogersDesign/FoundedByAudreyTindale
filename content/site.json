@@ -1,0 +1,321 @@
+{
+ "_doc": "Site-wide copy and settings. All copy is PLACEHOLDER until creative direction is final.",
+ "brand": {
+  "_doc": "The platform's name (nav wordmark, footer, page title). Kept separate from the curator so the site works whether the brand IS Audrey or is a publication founded by Audrey.",
+  "name": "Founded By Audrey Tindale",
+  "tagline": "The Digital Closet",
+  "monogram": "AT",
+  "_monogramDoc": "Placeholder for the logo mark shown top-centre. Set 'logo' to an SVG path to use real artwork.",
+  "logo": ""
+ },
+ "curator": {
+  "name": "Audrey Tindale",
+  "short": "Audrey",
+  "role": "Founder & Curator"
+ },
+ "nav": [
+  {
+   "label": "About",
+   "href": "./#about"
+  },
+  {
+   "label": "Dress Me",
+   "href": "dress-up.html"
+  },
+  {
+   "label": "Curated",
+   "href": "./#edit"
+  },
+  {
+   "label": "Drops",
+   "href": "./#community"
+  },
+  {
+   "label": "Hire Me",
+   "href": "stylist.html"
+  },
+  {
+   "label": "Contact",
+   "href": "contact.html"
+  }
+ ],
+ "hero": {
+  "headline": "Founded By\nAudrey Tindale",
+  "video": {
+   "_doc": "Full-bleed hero. 'landscape' (1920x1080) plays on wide screens, 'portrait' (1080x1920) on phones/tall screens; each fills the screen edge to edge. Files go in assets/video/. Keep them muted, 10-20s loops, H.264 MP4 (+ optional WebM), ideally under ~8 MB. The poster shows until the video starts (and if there is no video yet).",
+   "landscape": {
+    "mp4": "",
+    "webm": "",
+    "poster": "assets/hero/hero-tvs.jpg"
+   },
+   "portrait": {
+    "mp4": "",
+    "webm": "",
+    "poster": "assets/hero/hero-tvs.jpg"
+   },
+   "fallbackPoster": "assets/video/hero-poster-landscape.svg",
+   "focus": "60% 43%",
+   "_focusDoc": "'focus' is the point of the photo kept in frame when the screen crops it (CSS object-position). The current hero-tvs.jpg is the TV photo from the V3 Figma hero (node 30:29). Rights unconfirmed; swap in Audrey's own photo or video if needed."
+  },
+  "statement": "A fashion closet you can play with: real outfits, swappable pieces, and the finds Audrey can't stop talking about.",
+  "notes": [
+   "A New Kind of\nFashion Discovery",
+   "Styled by Audrey,\nRestyled by You"
+  ],
+  "_doc": "Layout follows the full-bleed editorial reference: giant wordmark top-left, statement bottom-right, small notes bottom-left. All copy is placeholder.",
+  "_collageV4": {
+   "_doc": "OFF for now (back to the TV-photo hero, Figma 67:1934). To switch to the magenta outfits hero (Figma 67:1333) rename this key to 'collage' and set notes to ['The Digital Closet','New looks every Friday']. Hero from the V4 Figma homepage (node 67:1333): magenta paper with Audrey's three outfits. 'outfits' is one transparent PNG of the three collages; 'box' places it as % of the hero on wide screens (from the 1440x900 frame). While 'collage' is set it replaces the hero video; the video now lives in the full-bleed 'film' section.",
+   "background": "assets/hero/hero-paper.jpg",
+   "outfits": "assets/hero/hero-outfits.png",
+   "alt": "Audrey's three outfits as paper-doll collages: feathers and leather, cape and cowboy boots, sherpa and micro shorts."
+  }
+ },
+ "drops": {
+  "eyebrow": "05 / Come Back Friday",
+  "headline": "Outfit Drops",
+  "weekday": 5,
+  "seasonal": [
+   {
+    "title": "The Holiday Edit",
+    "status": "Coming 12.12",
+    "body": "Placeholder: party dressing, gifting, and one very good coat."
+   },
+   {
+    "title": "Winter Archive",
+    "status": "January",
+    "body": "Placeholder: vintage and archive finds sourced by Audrey."
+   }
+  ]
+ },
+ "newsletter": {
+  "title": "Get the Edit",
+  "headline": "Get the Edit in Your Inbox",
+  "body": "One email a week. New looks, new finds, and the occasional secret.",
+  "action": "",
+  "method": "post",
+  "emailField": "email"
+ },
+ "disclosure": "Some links on this site are affiliate links. If you buy through them, Audrey may earn a commission at no extra cost to you.",
+ "cta": {
+  "label": "Shop the Closet",
+  "href": "gallery.html"
+ },
+ "about": {
+  "_doc": "Snapa-style statement: words fill from grey to black as you scroll. Placeholder copy.",
+  "statement": "Founded By Audrey Tindale is a fashion closet you can play with: real outfits, swappable pieces, and the finds Audrey can't stop talking about.",
+  "body": "Discovery should feel like entertainment, not a transaction. Every look is styled by Audrey, and every piece can be shopped."
+ },
+ "montage": {
+  "_doc": "Pinned scroll montage. Each frame swaps as you scroll; the pager jumps to a frame. Images: portrait photos (4:5 or 3:4) in assets/montage/. Placeholders for now. A frame can be a video instead: 'video': { 'mp4': 'assets/montage/x.mp4', 'poster': '...' } (best: no TikTok UI) or { 'tiktok': '<video id>', 'source': '<full TikTok URL>' } to embed from TikTok (a 'Watch on TikTok' link is added automatically). 'tiktok' at the top links the section to her profile. Add 'items': [product ids] to a frame to list those pieces on the right with shop links.",
+  "eyebrow": "In Audrey's World",
+  "tiktok": "https://www.tiktok.com/@audreytindale",
+  "tiktokHandle": "@audreytindale",
+  "frames": [
+   {
+    "image": "assets/montage/frame-01.svg",
+    "title": "Getting Dressed",
+    "body": "Placeholder: the ritual, the mirror, the fourth outfit change.",
+    "video": {
+     "tiktok": "7708155103202626829",
+     "source": "https://www.tiktok.com/@audreytindale/video/7708155103202626829"
+    },
+    "items": [
+     "sm-bags-amante-sasha",
+     "sm-bags-gldnprkr-camille-pouch",
+     "sm-bags-etsy-feather-crochet-clutch"
+    ],
+    "_itemsDoc": "The three bags in the Getting Dressed TikTok (zebra fringe, paisley pouch, green feather clutch)."
+   },
+   {
+    "image": "assets/montage/frame-02.svg",
+    "title": "The Find",
+    "body": "Placeholder: vintage racks, new labels, the piece that started a look."
+   },
+   {
+    "image": "assets/montage/frame-03.svg",
+    "title": "Out in the City",
+    "body": "Placeholder: where the outfit actually goes.",
+    "look": "audrey-aug-14",
+    "_lookDoc": "This frame shows a Get the Look post (content/get-the-look.json, by id): the photo gets numbered dots and the right column lists the pieces. Its 'image' is ignored while 'look' is set."
+   },
+   {
+    "image": "assets/montage/frame-04.svg",
+    "title": "Make It Yours",
+    "body": "Placeholder: then it's your turn, in the closet below."
+   }
+  ]
+ },
+ "shopmy": {
+  "_doc": "Audrey's ShopMy storefront. Product 'affiliate.url' values should be her ShopMy links.",
+  "collections": [
+   "https://shopmy.us/collections/5529771"
+  ],
+  "shop": "https://shopmy.us/shop/audreytindale"
+ },
+ "contact": {
+  "_doc": "Contact page (contact.html). PLACEHOLDER copy. Set 'email' to show a direct address and to make the form open the visitor's mail app; or set 'action' to a form provider URL (Formspree, Netlify Forms, etc.) to post the form there.",
+  "eyebrow": "Contact",
+  "headline": "Say Hello",
+  "intro": "Brand partnerships, press, styling, or a find you think I'd love. Tell me everything.",
+  "reasons": [
+   "Brand partnership",
+   "Press",
+   "Styling & collaborations",
+   "A find for Audrey",
+   "Just saying hi"
+  ],
+  "email": "",
+  "action": "",
+  "method": "post",
+  "note": "I read everything. Replies usually within a week.",
+  "links": [
+   {
+    "label": "Shop on ShopMy",
+    "href": "https://shopmy.us/shop/audreytindale"
+   },
+   {
+    "label": "Instagram",
+    "href": ""
+   },
+   {
+    "label": "TikTok",
+    "href": "https://www.tiktok.com/@audreytindale"
+   }
+  ]
+ },
+ "footer": {
+  "_doc": "Fun footer. 'marquee' scrolls across the top; 'columns' are link lists. A link with an empty href shows as plain text until its URL is added.",
+  "marquee": [
+   "Styled by Audrey",
+   "Restyled by you",
+   "Finds too good to keep to myself",
+   "The Digital Closet"
+  ],
+  "columns": [
+   {
+    "title": "Explore",
+    "links": [
+     {
+      "label": "Shop the Closet",
+      "href": "gallery.html"
+     },
+     {
+      "label": "Dress Me",
+      "href": "dress-up.html"
+     },
+     {
+      "label": "Curated by Audrey",
+      "href": "./#edit"
+     },
+     {
+      "label": "Outfit Drops",
+      "href": "./#community"
+     }
+    ]
+   },
+   {
+    "title": "Say Hello",
+    "links": [
+     {
+      "label": "Hire me as a stylist",
+      "href": "stylist.html"
+     },
+     {
+      "label": "Contact",
+      "href": "contact.html"
+     },
+     {
+      "label": "Newsletter",
+      "href": "#newsletter"
+     },
+     {
+      "label": "ShopMy",
+      "href": "https://shopmy.us/shop/audreytindale"
+     },
+     {
+      "label": "Instagram",
+      "href": ""
+     },
+     {
+      "label": "TikTok",
+      "href": "https://www.tiktok.com/@audreytindale"
+     }
+    ]
+   }
+  ]
+ },
+ "stylist": {
+  "_doc": "Hire Me page (stylist.html). PLACEHOLDER copy: Audrey should confirm services, formats and pricing. 'price' can be a figure ('From $250') or 'On request'. The form uses contact.email / contact.action unless 'action' or 'email' is set here.",
+  "eyebrow": "Styling with Audrey",
+  "headline": "Hire Me as\nYour Stylist",
+  "intro": "Getting dressed should feel like the best part of your day. I'll help you find what works, use what you already own, and discover the pieces you didn't know you were missing.",
+  "services": [
+   {
+    "title": "Personal Styling Session",
+    "body": "We talk about your life, your style and what's not working, then I build a lookbook of outfits around you, with shoppable links for anything new.",
+    "format": "Virtual or in person",
+    "price": "On request"
+   },
+   {
+    "title": "The Closet Edit",
+    "body": "We go through your wardrobe together: what to keep, what to tailor, what to let go, and new outfits from pieces you already own.",
+    "format": "In person",
+    "price": "On request"
+   },
+   {
+    "title": "Personal Shopping",
+    "body": "A shopping list built for you, or a day out together. Emerging brands, vintage, and the finds you wouldn't spot on your own.",
+    "format": "Virtual or in person",
+    "price": "On request"
+   },
+   {
+    "title": "Event & Occasion Styling",
+    "body": "Weddings, galas, holidays, a big presentation. One look (or three), head to toe, ready on the day.",
+    "format": "Virtual or in person",
+    "price": "On request"
+   },
+   {
+    "title": "Brand, Editorial & Content Styling",
+    "body": "Styling for shoots, campaigns, lookbooks and social content, from moodboard to final frame.",
+    "format": "Project based",
+    "price": "On request"
+   }
+  ],
+  "steps": [
+   {
+    "title": "Tell Me About You",
+    "body": "Fill in the form below: what you need, when, and anything I should know."
+   },
+   {
+    "title": "We Talk",
+    "body": "A short call to get a feel for your style, your life and your budget."
+   },
+   {
+    "title": "The Edit",
+    "body": "I put together your looks, a lookbook with links to shop anything new."
+   },
+   {
+    "title": "Wear It",
+    "body": "Get dressed, feel great, and come back whenever you want a refresh."
+   }
+  ],
+  "reasons": [
+   "Personal styling",
+   "Closet edit",
+   "Personal shopping",
+   "Event styling",
+   "Brand & editorial"
+  ],
+  "note": "I'll reply within a week to set up a call."
+ },
+ "film": {
+  "_doc": "Full-bleed photo section after Dress Me (V4 Figma 67:1889) with a 'Watch the video' button. 'link' is where the button goes (for now Audrey's TikTok profile, PLACEHOLDER until she picks the video). Set 'mp4' to an MP4 in assets/video/ to play it on the page instead of linking out. 'focus' is the part of the photo kept in frame when the screen crops it.",
+  "poster": "assets/hero/clothes-rack.jpg",
+  "_posterDoc": "PLACEHOLDER photo from Brooke (rail of fur-trim coats and heels). Rights unconfirmed; swap for Audrey's own photo or confirm before launch.",
+  "focus": "50% 62%",
+  "alt": "A clothes rail of fur-trimmed coats in pinks, reds and animal prints, with rows of heels lined up underneath.",
+  "mp4": "",
+  "link": "https://www.tiktok.com/@audreytindale",
+  "label": "Watch the video"
+ }
+}

@@ -1,0 +1,62 @@
+/* PP Neue Montreal (Pangram Pangram). Check the web licence covers this site before launch. */
+@font-face { font-family: "PP Neue Montreal"; src: url("../assets/fonts/PPNeueMontreal-Light.otf") format("opentype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("../assets/fonts/PPNeueMontreal-LightItalic.otf") format("opentype"); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("../assets/fonts/PPNeueMontreal-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("../assets/fonts/PPNeueMontreal-Italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("../assets/fonts/PPNeueMontreal-Semibold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: swap; }
+
+/* ==========================================================================
+   PROVISIONAL design tokens. Not the brand identity.
+   Every colour, font and size used by the site comes from here, so the final
+   identity (from the Figma files) can be applied by editing only this file.
+   ========================================================================== */
+:root {
+  /* Colour: sleek white, black type */
+  --c-bg: #ffffff;
+  --c-surface: #f6f6f4;
+  --c-ink: #0d0d0d;
+  --c-ink-soft: #6b6b6b;
+  --c-line: #e4e4e1;
+  --c-accent: #0d0d0d;          /* swap for a brand accent later */
+  /* Photography keeps its own colour; set to grayscale(1) to make all hero/montage photos B&W. */
+  --photo-filter: none;
+  --c-focus: #000000;            /* black focus ring, white halo below */
+
+  /* Type: PP Neue Montreal throughout (Light for display, Regular body) */
+  --f-display: "PP Neue Montreal", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f-body: "PP Neue Montreal", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f-note: "Courier New", Courier, monospace;   /* typewriter captions on the collage only */
+  --w-display: 300;
+
+  --t-xs: 0.75rem;
+  --t-sm: 0.875rem;
+  --t-md: 1rem;
+  --t-lg: clamp(1.15rem, 1rem + 0.6vw, 1.4rem);
+  --t-display: clamp(2.6rem, 1.2rem + 6vw, 6.5rem);
+  --t-display-sm: clamp(1.8rem, 1.2rem + 2.4vw, 3rem);
+  --t-hero: clamp(3.4rem, 1rem + 11vw, 12rem);
+
+  /* Space + layout */
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+  --s-5: 1.5rem;  --s-6: 2rem;   --s-7: 3rem;    --s-8: 5rem; --s-9: 8rem;
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --max: 1440px;
+  --radius: 0;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-pop: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 160ms;
+  --dur: 320ms;
+  --dur-slow: 520ms;
+
+  /* Paper-doll cutout edge: white border + soft lift */
+  /* Closet stage paper: an original grey paper texture tinted with this colour.
+     Change the colour to restyle the backdrop (e.g. #f3f1ec for white paper). */
+  --stage-paper: #b0cbec;
+  --stage-paper-texture: url("../assets/textures/paper-blue-fold.jpg");
+  --cutout-edge:
+    drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff)
+    drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)
+    drop-shadow(0 6px 10px rgb(0 0 0 / 0.14));
+}
